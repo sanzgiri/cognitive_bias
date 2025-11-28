@@ -1,0 +1,110 @@
+{
+    "Anchoring Bias": {
+        "source": "Wikipedia",
+        "target": "Anchoring (cognitive bias)"
+    },
+    "Confirmation Bias": {
+        "source": "Wikipedia",
+        "target": "Confirmation bias"
+    },
+    "Compromise effect": {
+        "source": "External",
+        "target": "https://www.numberanalytics.com/blog/compromise-effect-cognitive-science"
+    },
+    "Consistency bias": {
+        "source": "Wikipedia",
+        "target": "Choice-supportive bias"
+    },
+    "Context neglect bias": {
+        "source": "Wikipedia",
+        "target": "Base rate fallacy"
+    },
+    "Domain neglect bias": {
+        "source": "Wikipedia",
+        "target": "Transfer of learning"
+    },
+    "Doubling-back aversion": {
+        "source": "Wikipedia",
+        "target": "Sunk cost"
+    },
+    "Dread aversion": {
+        "source": "Wikipedia",
+        "target": "Risk aversion"
+    },
+    "False priors": {
+        "source": "Wikipedia",
+        "target": "Prior probability"
+    },
+    "Hedonic recall bias": {
+        "source": "Wikipedia",
+        "target": "Fading affect bias"
+    },
+    "Humor effect": {
+        "source": "External",
+        "target": "https://effectiviology.com/humor-effect/"
+    },
+    "Illusion of learning": {
+        "source": "Wikipedia",
+        "target": "Frequency illusion"
+    },
+    "Impact Bias": {
+        "source": "Wikipedia",
+        "target": "Impact bias"
+    },
+    "Interoceptive bias": {
+        "source": "Wikipedia",
+        "target": "Interoception"
+    },
+    "Misinterpreted-effort hypothesis": {
+        "source": "Wikipedia",
+        "target": "Effort heuristic"
+    },
+    "Phantom effect": {
+        "source": "Wikipedia",
+        "target": "Decoy effect"
+    },
+    "Placement bias": {
+        "source": "Wikipedia",
+        "target": "Serial position effect"
+    },
+    "Quantification bias": {
+        "source": "Wikipedia",
+        "target": "McNamara fallacy"
+    },
+    "Shared information bias": {
+        "source": "Wikipedia",
+        "target": "Shared information bias"
+    },
+    "Teleological Bias": {
+        "source": "Wikipedia",
+        "target": "Teleology"
+    },
+    "Value selection bias": {
+        "source": "Wikipedia",
+        "target": "Selection bias"
+    },
+    "Bottom-Dollar Effect": {
+        "source": "Wikipedia",
+        "target": "Pain of paying"
+    },
+    "Bye-Now Effect": {
+        "source": "Wikipedia",
+        "target": "Present bias"
+    },
+    "False Consensus Effect": {
+        "source": "Wikipedia",
+        "target": "False consensus effect"
+    },
+    "Form function attribution bias": {
+        "source": "Wikipedia",
+        "target": "Form follows function"
+    },
+    "G. I. Joe fallacy": {
+        "source": "Wikipedia",
+        "target": "Value-action gap"
+    },
+    "Peak-end Rule": {
+        "source": "Wikipedia",
+        "target": "Peak–end rule"
+    }
+}

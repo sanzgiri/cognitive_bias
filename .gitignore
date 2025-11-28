@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+.DS_Store
+
+# Node
+node_modules/
+.next/
+out/
+build/
+
+# Project specific
+mental_models_reference/
+failures.txt
+tmp/
