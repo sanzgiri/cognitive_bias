@@ -1,5 +1,7 @@
 import { Suspense } from 'react';
+import Link from 'next/link';
 import { getSortedBiasesData } from '../lib/biases';
+import { CREATOR_NAME, CREATOR_URL } from '../lib/site';
 import BiasExplorer from './BiasExplorer';
 
 export default function Home() {
@@ -25,7 +27,9 @@ export default function Home() {
 
       <footer className="site-footer">
         <p>AI-assisted educational content. Verify consequential claims with primary sources.</p>
-        <p>Maintained by the Cognitive Bias Encyclopedia project.</p>
+        <p>
+          Created by <Link href={CREATOR_URL}>{CREATOR_NAME}</Link> and maintained as an open-source project.
+        </p>
       </footer>
     </div>
   );

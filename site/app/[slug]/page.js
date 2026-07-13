@@ -1,7 +1,7 @@
 import { getBiasData, getAllBiasIds, getSortedBiasesData } from '../../lib/biases';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { absoluteUrl, SITE_NAME } from '../../lib/site';
+import { absoluteUrl, CREATOR_NAME, CREATOR_URL, SITE_NAME } from '../../lib/site';
 
 export async function generateStaticParams() {
     const paths = getAllBiasIds();
@@ -87,7 +87,7 @@ export default async function BiasPage({ params }) {
             inDefinedTermSet: absoluteUrl('/'),
             sameAs: biasData.source_url || biasData.wiki_url,
         },
-        author: { '@type': 'Organization', name: SITE_NAME },
+        author: { '@type': 'Person', name: CREATOR_NAME, url: CREATOR_URL },
         publisher: { '@type': 'Organization', name: SITE_NAME },
     };
 
