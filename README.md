@@ -1,93 +1,106 @@
 # Cognitive Bias Encyclopedia
 
-A comprehensive, AI-generated encyclopedia of cognitive biases, built with Python, Ollama, and Next.js.
+A searchable, statically generated encyclopedia of cognitive biases. The repository combines a curated CSV taxonomy, Markdown articles, a Python/Ollama content pipeline, and a Next.js website.
 
-## Overview
+- Live site: <https://cognitivebias.netlify.app/>
+- Source: <https://github.com/sanzgiri/cognitive_bias>
 
-This project automates the creation of a detailed knowledge base for cognitive biases. It uses a local LLM (Ollama) to synthesize information from Wikipedia and other sources into structured Markdown content, which is then presented via a modern Next.js static website.
+> Articles may contain AI-generated material. Treat them as educational overviews and verify consequential claims against primary sources.
 
 ## Features
 
--   **Automated Content Generation**: Python scripts scrape data and use Ollama (Mistral) to generate comprehensive articles for hundreds of cognitive biases.
--   **Smart Mappings**: Handles edge cases and missing Wikipedia pages via `mappings.json` to ensure high coverage.
--   **Modern Web Interface**: A fast, responsive Next.js application to browse and read about biases.
--   **Markdown-based**: All content is stored as static Markdown files with frontmatter, making it easy to manage and portable.
+- 230+ bias and related-concept articles organized by category and subcategory
+- Static Next.js pages with per-article metadata
+- Searchable and filterable index
+- Sitemap, robots policy, canonical URLs, and structured data
+- Repeatable content validation and quality reports
+- Optional local batch generation through an Ollama-compatible endpoint
 
-## Prerequisites
+## Requirements
 
--   **Python 3.12+**
--   **Node.js 18+**
--   **Ollama**: Installed and running locally (default model: `mistral`).
--   **uv**: For Python dependency management.
+- Python 3.12+
+- [`uv`](https://docs.astral.sh/uv/)
+- Node.js 20.9+
+- An Ollama-compatible server only when generating content
 
 ## Setup
 
-1.  **Clone the repository**:
-    ```bash
-    git clone <repository-url>
-    cd cognitive_bias
-    ```
+```bash
+uv sync
+cd site
+npm install
+```
 
-2.  **Install Python dependencies**:
-    ```bash
-    uv sync
-    ```
+## Run the website
 
-3.  **Install Node.js dependencies**:
-    ```bash
-    cd site
-    npm install
-    cd ..
-    ```
+```bash
+cd site
+npm run dev
+```
 
-4.  **Start Ollama**:
-    Ensure Ollama is running in the background:
-    ```bash
-    ollama serve
-    ```
+Open <http://localhost:3000>.
 
-## Usage
+## Quality checks
 
-### Content Generation
+From `site/`:
 
-To generate or update the content for cognitive biases:
+```bash
+npm run lint
+npm run validate:content
+npm run build
+# Or run all three:
+npm run check
+```
 
-1.  **Run the main processing script**:
-    ```bash
-    uv run process_biases.py
-    ```
-    This reads from `Master_Cognitive_Biases_Complete_Full.csv`, fetches content (Wikipedia/External), and uses Ollama to generate Markdown files in `content/biases/`.
+The content validator writes `reports/content-audit.json`. Schema and coverage problems fail the command; legacy quality concerns are reported as warnings so they can be improved incrementally.
 
-2.  **Handle Failures**:
-    If any entries fail, they are logged to `failures.txt`. You can retry them specifically:
-    ```bash
-    uv run scripts/process_failures.py
-    ```
+## Generate content
 
-### Running the Website
+The canonical generator is `scripts/generate_content.py`. By default it targets a local Ollama server and the configured reasoning model; override either with environment variables.
 
-1.  **Start the development server**:
-    ```bash
-    cd site
-    npm run dev
-    ```
-    Open [http://localhost:3000](http://localhost:3000) to view the site.
+```bash
+# Generate only missing articles
+uv run scripts/generate_content.py
 
-2.  **Build for production**:
-    ```bash
-    cd site
-    npm run build
-    ```
+# Try a small batch
+uv run scripts/generate_content.py --limit 3
 
-## Project Structure
+# Regenerate existing articles explicitly
+uv run scripts/generate_content.py --overwrite --limit 3
 
--   `content/`: Generated Markdown files for each bias.
--   `site/`: Next.js web application source code.
--   `scripts/`: Utility scripts (e.g., failure processing).
--   `process_biases.py`: Main script for content generation.
--   `mappings.json`: Configuration mapping biases to specific Wikipedia pages or external URLs.
--   `Master_Cognitive_Biases_Complete_Full.csv`: Source dataset of biases.
+# Override endpoint/model
+OLLAMA_API_URL=http://localhost:11434/api/generate \
+OLLAMA_MODEL=qwen3.6:35b-a3b \
+uv run scripts/generate_content.py --limit 3
+```
+
+`process_biases.py` remains as a backward-compatible wrapper. Failed source lookups can be retried with:
+
+```bash
+uv run scripts/process_failures.py
+```
+
+To combine split CSV exports:
+
+```bash
+uv run scripts/combine_csv_parts.py
+```
+
+## Content model
+
+- `Master_Cognitive_Biases_Complete_Full.csv` — canonical taxonomy and source hints
+- `content/biases/<bias_id>.md` — published article and frontmatter
+- `mappings.json` — explicit source mappings for difficult records
+- `reports/content-audit.json` — generated quality inventory
+
+Newly generated articles record their source, model, generation timestamp, and review status. Generation does not imply factual review.
+
+## Deployment
+
+Netlify configuration is in `netlify.toml`. The app base is `site/`, and the Next.js runtime is handled by `@netlify/plugin-nextjs`.
+
+Set `NEXT_PUBLIC_SITE_URL` if deploying under a different canonical origin.
 
 ## License
 
-[MIT](LICENSE)
+MIT. See [LICENSE](LICENSE).

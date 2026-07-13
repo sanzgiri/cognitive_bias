@@ -6,35 +6,54 @@ subcategory: "Valuation"
 domain_tags: "economics; psychology; finance"
 short_definition: "The tendency to underestimate the effect of inflation on purchasing power."
 wiki_url: "https://en.wikipedia.org/wiki/Money_illusion"
+source_url: "https://en.wikipedia.org/wiki/Money_illusion"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-12T23:27:05.089919+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **Money Illusion**
+## Definition
 
-The tendency to underestimate the effect of inflation on purchasing power, known as money illusion, is a significant cognitive bias that plays a crucial role in economics and everyday life. This phenomenon was first coined by Irving Fisher in 1911 and popularized by John Maynard Keynes in the early 20th century.
+Money illusion, also referred to as price illusion, is a cognitive bias in which individuals evaluate money based on its nominal value rather than its real purchasing power. This phenomenon involves mistaking the face value of currency for its actual worth relative to previous time periods. The concept was originally coined by Irving Fisher in his work *Stabilizing the Dollar* and later popularized by John Maynard Keynes during the early twentieth century. Fisher subsequently published a significant text on the subject titled *The Money Illusion* in 1928.
 
-**What it is**
+Fundamentally, viewing purchasing power through the lens of nominal value is considered false because modern fiat currencies lack intrinsic value. Their real value is determined exclusively by the prevailing price level. While the concise definition suggests that this bias causes people to underestimate the effect of inflation on purchasing power, the cited material clarifies that the core mechanism is a failure to distinguish between nominal and real terms entirely. Individuals treat the face value as if it were the real value, leading to errors in judgment regarding wealth and economic outcomes.
 
-Money illusion occurs when individuals perceive the face value (nominal value) of money as its actual purchasing power, ignoring the impact of inflation on their real value. Fiat currencies have no intrinsic value and their worth depends solely on the current price level. This misunderstanding can lead to a series of economic consequences that affect individual and collective decision-making.
+## How it works
 
-**Why it happens**
+The existence of money illusion is not universally accepted; monetary economists who argue for rational behavior contend that people act rationally by thinking in real prices regarding their wealth. However, empirical evidence supports the existence of the effect, demonstrating that it influences behavior in various experimental and real-world contexts.
 
-The existence of money illusion is rooted in various factors, including cognitive biases, heuristics, and the complexity of understanding inflation and its impact on purchasing power. Nominal prices provide a convenient rule of thumb for determining value, while real prices are only calculated when they seem highly salient, such as during periods of hyperinflation or long-term contracts.
+Explanations for this phenomenon generally rely on heuristics. Nominal prices serve as a convenient rule of thumb for determining value. Real prices are typically only calculated when they become highly salient, such as during periods of hyperinflation or within the context of long-term contracts. When nominal changes occur, they can influence demand even if real prices remain constant.
 
-**Examples**
+The bias influences economic behavior in three primary ways:
+1.  **Price Stickiness:** Money illusion is proposed as a reason why nominal prices are slow to change, even when inflation causes real prices to fall or costs to rise.
+2.  **Contractual Structures:** Contracts and laws are not indexed to inflation as frequently as rational economic theory would predict.
+3.  **Social Discourse:** Formal media and general social discourse often reflect confusion between real and nominal value.
 
-1. **Price Stickiness**: During periods of high inflation, nominal prices may remain unchanged due to money illusion, even though their real value has decreased. This can lead to economic inefficiencies and distortions in the market.
-2. **Contracts and Laws**: Contracts and laws that are not indexed to inflation can cause problems when inflation occurs. For instance, a fixed wage contract may seem fair at the time of signing but become unfair as inflation erodes its real value over time.
-3. **Social Discourse**: Money illusion influences social discourse, leading to confusion about real and nominal values in formal media and everyday conversations. This misunderstanding can affect public perception of economic policies and their impact on living standards.
+## Evidence and limitations
 
-**How to avoid it**
+Empirical evidence for money illusion was provided by Eldar Shafir, Peter A. Diamond, and Amos Tversky in 1997. Their work demonstrated that the bias affects behavior across various situations. One notable finding relates to perceptions of fairness regarding income changes. Experiments indicate that people generally perceive an approximate 2% cut in nominal income (with no change in monetary value) as unfair. Conversely, they view a 2% rise in nominal income as fair even when there is 4% inflation. These two scenarios are almost rational equivalents, yet the perception differs significantly due to the framing of the nominal change. This result aligns with 'Myopic Loss Aversion theory'.
 
-To mitigate money illusion, individuals and policymakers should focus on understanding and communicating the concept of purchasing power parity (PPP) more effectively. PPP adjusts nominal values for inflation to reflect real value changes, helping people make informed decisions about their finances. Additionally, indexing contracts and laws to inflation can help protect against the erosion of real value caused by inflation.
+The implications of money illusion extend to macroeconomic theories, particularly regarding the Phillips curve. Some suggest that money illusion implies a negative relationship between inflation and unemployment might hold, contrary to more recent theories like the "expectations-augmented Phillips curve." If workers use nominal wages as a reference point for evaluating offers, firms can maintain relatively lower real wages during high inflation because workers accept seemingly high nominal wage increases. These lower real wages allow firms to hire more workers in such periods.
 
-**References**
-- [Wikipedia Entry](https://en.wikipedia.org/wiki/Money_illusion)
-- Fehr, E., & Tyran, J.-R. (2001). Does Money Illusion Matter? American Economic Review, 91(5), 1239–1262. doi:10.1257/aer.91.5.1239
-- Howitt, P. (1987). money illusion. In The New Palgrave: A Dictionary of Economics (pp. 518–519). London: Macmillan. ISBN 978-0-333-37235-7
-- Weber, B., Rangel, A., Wibral, M., & Falk, A. (2009). The medial prefrontal cortex exhibits money illusion. PNAS, 106(13), 5025–5028. doi:10.1073/pnas.0901490106
-- Akerlof, G. A., & Shiller, R. J. (2009). Animal Spirits. Princeton University Press. ISBN 9780691142333
-- Thaler, R. H. (1997). Irving Fisher: Modern Behavioral Economist. In The American Economic Review Vol 87, No 2, Papers and Proceedings of the Hundred and Fourth Annual Meeting of the American Economic Association (May, 1997)
-- Dixon, H. (2008). New Keynesian Economics. In The New Palgrave Dictionary of Economics: New Keynesian macroeconomics.
+However, money illusion alone is not sufficient to explain the mechanism underlying the Friedmanian version of the Phillips curve. Two additional assumptions are required:
+1.  Prices respond differently to modified demand conditions; increased aggregate demand influences commodity prices sooner than labor market prices. Consequently, the drop in unemployment results from decreasing real wages, and the return to the natural rate of unemployment occurs only when employees accurately judge the situation and recognize the actual dynamics of prices and wages (effectively ending the money illusion).
+2.  There is an informational asymmetry where employers clearly observe changes in real and nominal wages and prices that employees are unaware of.
+
+The new classical version of the Phillips curve aimed to remove these additional presumptions, yet its mechanism still requires the presence of money illusion.
+
+## Examples
+
+Practical illustrations of money illusion include the discrepancy in how people perceive income adjustments relative to inflation. As noted in the evidence section, a 2% nominal pay cut is viewed negatively, while a 2% nominal raise during 4% inflation is viewed positively, despite both resulting in similar real economic outcomes for the worker.
+
+In the labor market, money illusion allows firms to hire more workers during periods of high inflation. Workers may accept nominal wage increases that do not fully compensate for inflation, thereby accepting lower real wages because they focus on the nominal figure. This behavior enables firms to expand their workforce temporarily until employees recognize the true dynamics of prices and wages.
+
+Additionally, the bias manifests in the rigidity of economic structures. Nominal prices often remain sticky despite changes in real costs or demand due to inflation. Furthermore, legal contracts and laws frequently fail to include inflation indexing, reflecting a broader societal confusion between nominal and real values.
+
+## How to reduce its influence
+
+The cited material does not provide specific strategies or interventions for individuals or institutions to actively reduce the influence of money illusion. It describes the phenomenon as a persistent cognitive bias rooted in heuristic processing, where nominal values are used as default rules of thumb. The text notes that real prices are only calculated when they become "highly salient," such as during hyperinflation or in long-term contracts. This suggests that awareness of these specific contexts may trigger more rational calculation, but no explicit methods for mitigation are documented in the cited source.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/Money_illusion)

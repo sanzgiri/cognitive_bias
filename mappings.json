@@ -1,110 +1,1142 @@
 {
-    "Anchoring Bias": {
+  "Anchoring Bias": {
+    "source": "Wikipedia",
+    "target": "Anchoring (cognitive bias)"
+  },
+  "Confirmation Bias": {
+    "source": "Wikipedia",
+    "target": "Confirmation bias"
+  },
+  "Compromise effect": {
+    "source": "External",
+    "target": "https://www.numberanalytics.com/blog/compromise-effect-cognitive-science"
+  },
+  "Consistency bias": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1080/09658211.2023.2232568"
+      },
+      {
         "source": "Wikipedia",
-        "target": "Anchoring (cognitive bias)"
-    },
-    "Confirmation Bias": {
-        "source": "Wikipedia",
-        "target": "Confirmation bias"
-    },
-    "Compromise effect": {
-        "source": "External",
-        "target": "https://www.numberanalytics.com/blog/compromise-effect-cognitive-science"
-    },
-    "Consistency bias": {
-        "source": "Wikipedia",
-        "target": "Choice-supportive bias"
-    },
-    "Context neglect bias": {
-        "source": "Wikipedia",
-        "target": "Base rate fallacy"
-    },
-    "Domain neglect bias": {
-        "source": "Wikipedia",
-        "target": "Transfer of learning"
-    },
-    "Doubling-back aversion": {
+        "target": "List of cognitive biases"
+      }
+    ]
+  },
+  "Context neglect bias": {
+    "source": "Wikipedia",
+    "target": "Base rate fallacy"
+  },
+  "Domain neglect bias": {
+    "source": "Crossref",
+    "target": "10.1109/TE.2022.3218013"
+  },
+  "Doubling-back aversion": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1177/09567976251331053"
+      },
+      {
         "source": "Wikipedia",
         "target": "Sunk cost"
-    },
-    "Dread aversion": {
-        "source": "Wikipedia",
-        "target": "Risk aversion"
-    },
-    "False priors": {
-        "source": "Wikipedia",
-        "target": "Prior probability"
-    },
-    "Hedonic recall bias": {
+      }
+    ]
+  },
+  "Dread aversion": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.31234/osf.io/mbp59"
+      },
+      {
+        "source": "Crossref",
+        "target": "10.2139/ssrn.3822640"
+      }
+    ]
+  },
+  "False priors": {
+    "source": "Wikipedia",
+    "target": "Prior probability"
+  },
+  "Hedonic recall bias": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1027/2151-2604/a000306"
+      },
+      {
         "source": "Wikipedia",
         "target": "Fading affect bias"
-    },
-    "Humor effect": {
+      }
+    ]
+  },
+  "Humor effect": {
+    "source": "External",
+    "target": "https://effectiviology.com/humor-effect/"
+  },
+  "Illusion of learning": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1007/s11409-017-9175-0"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Metacognition"
+      }
+    ]
+  },
+  "Impact Bias": {
+    "source": "Wikipedia",
+    "target": "Impact bias"
+  },
+  "Placement bias": {
+    "source": "Wikipedia",
+    "target": "Serial position effect"
+  },
+  "Quantification bias": {
+    "source": "Wikipedia",
+    "target": "McNamara fallacy"
+  },
+  "Shared information bias": {
+    "source": "Wikipedia",
+    "target": "Shared information bias"
+  },
+  "Teleological Bias": {
+    "source": "Wikipedia",
+    "target": "Teleology"
+  },
+  "Value selection bias": {
+    "source": "Wikipedia",
+    "target": "Selection bias"
+  },
+  "Bottom-Dollar Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/bottom-dollar-effect"
+  },
+  "Bye-Now Effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1086/673960"
+      },
+      {
         "source": "External",
-        "target": "https://effectiviology.com/humor-effect/"
-    },
-    "Illusion of learning": {
+        "target": "https://thedecisionlab.com/biases/bye-now-effect"
+      }
+    ]
+  },
+  "False Consensus Effect": {
+    "source": "Wikipedia",
+    "target": "False consensus effect"
+  },
+  "Form function attribution bias": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1109/TCDS.2018.2851569"
+      },
+      {
         "source": "Wikipedia",
-        "target": "Frequency illusion"
-    },
-    "Impact Bias": {
+        "target": "Anthropomorphism"
+      }
+    ]
+  },
+  "G. I. Joe fallacy": {
+    "source": "PDF",
+    "target": "https://www.hbs.edu/ris/Publication%20Files/21-084_436ebba8-c832-4922-bb6e-49d000a77df3.pdf"
+  },
+  "Peak-end Rule": {
+    "source": "Wikipedia",
+    "target": "Peak–end rule"
+  },
+  "Conservatism": {
+    "source": "Wikipedia",
+    "target": "Conservatism (belief revision)"
+  },
+  "Naïve cynicism": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1037/0022-3514.76.5.743"
+      },
+      {
         "source": "Wikipedia",
-        "target": "Impact bias"
-    },
-    "Interoceptive bias": {
+        "target": "Naïve cynicism"
+      }
+    ]
+  },
+  "Rhyme as reason effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1111/1467-9280.00282"
+      },
+      {
         "source": "Wikipedia",
-        "target": "Interoception"
-    },
-    "Misinterpreted-effort hypothesis": {
+        "target": "Rhyme-as-reason effect"
+      }
+    ]
+  },
+  "Semmelweis reflex": {
+    "sources": [
+      {
         "source": "Wikipedia",
-        "target": "Effort heuristic"
-    },
-    "Phantom effect": {
+        "target": "Semmelweis reflex"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Ignaz Semmelweis"
+      }
+    ]
+  },
+  "Incentivization": {
+    "sources": [
+      {
+        "source": "Wikipedia",
+        "target": "Incentive"
+      },
+      {
+        "source": "Crossref",
+        "target": "10.1037/0033-2909.125.6.627"
+      }
+    ]
+  },
+  "Aesthetic–usability effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1145/223355.223680"
+      },
+      {
+        "source": "PDF",
+        "target": "http://masui.org.s3.amazonaws.com/b/d/bdd052e6233fbeb0380491c7af408502.pdf"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Aesthetic–usability effect"
+      }
+    ]
+  },
+  "Gender differences in eyewitness memory": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.2466/pms.1995.80.1.59"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Sex differences in memory"
+      }
+    ]
+  },
+  "Planning Fallacy": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1037/0022-3514.67.3.366"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Planning fallacy"
+      }
+    ]
+  },
+  "Embodied cognition": {
+    "sources": [
+      {
+        "source": "Wikipedia",
+        "target": "Embodied cognition"
+      }
+    ]
+  },
+  "Scope neglect": {
+    "source": "Wikipedia",
+    "target": "Scope neglect"
+  },
+  "Hostile attribution bias": {
+    "source": "Wikipedia",
+    "target": "Hostile attribution bias"
+  },
+  "Status Quo Bias": {
+    "source": "Wikipedia",
+    "target": "Status quo bias"
+  },
+  "Motivating Uncertainty Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/motivating-uncertainty-effect"
+  },
+  "Attribute substitution": {
+    "source": "Wikipedia",
+    "target": "Attribute substitution"
+  },
+  "Dunning–Kruger Effect": {
+    "source": "Wikipedia",
+    "target": "Dunning–Kruger effect"
+  },
+  "Illusion of Transparency": {
+    "source": "Wikipedia",
+    "target": "Illusion of transparency"
+  },
+  "Frequency illusion": {
+    "source": "Wikipedia",
+    "target": "Frequency illusion"
+  },
+  "Reminiscence bump": {
+    "source": "Wikipedia",
+    "target": "Reminiscence bump"
+  },
+  "Naive Allocation": {
+    "source": "Wikipedia",
+    "target": "Naive diversification"
+  },
+  "Hyperbolic Discounting": {
+    "source": "Wikipedia",
+    "target": "Present bias"
+  },
+  "Outgroup homogeneity bias": {
+    "source": "Wikipedia",
+    "target": "Out-group homogeneity"
+  },
+  "Look-elsewhere Effect": {
+    "source": "Wikipedia",
+    "target": "Multiple comparisons problem"
+  },
+  "Weber–Fechner law": {
+    "source": "Wikipedia",
+    "target": "Weber–Fechner law"
+  },
+  "Von Restorff effect": {
+    "source": "Wikipedia",
+    "target": "Von Restorff effect"
+  },
+  "Generation effect": {
+    "source": "Wikipedia",
+    "target": "Generation effect"
+  },
+  "Law of the Instrument": {
+    "source": "Wikipedia",
+    "target": "Law of the instrument"
+  },
+  "Exaggerated expectation": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1037/a0025940"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "List of cognitive biases"
+      }
+    ]
+  },
+  "Disposition Effect": {
+    "source": "Wikipedia",
+    "target": "Disposition effect"
+  },
+  "Primacy Effect": {
+    "source": "Wikipedia",
+    "target": "Serial-position effect"
+  },
+  "Puritanical bias": {
+    "source": "Wikipedia",
+    "target": "Puritanical bias"
+  },
+  "Effort justification": {
+    "source": "Wikipedia",
+    "target": "Effort justification"
+  },
+  "Response Bias": {
+    "source": "Wikipedia",
+    "target": "Response bias"
+  },
+  "Commitment Bias": {
+    "source": "Wikipedia",
+    "target": "Entrapment"
+  },
+  "Representativeness Heuristic": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/representativeness-heuristic"
+  },
+  "Empathy Gap": {
+    "source": "Wikipedia",
+    "target": "Hot-cold empathy gap"
+  },
+  "Sexual underperception bias": {
+    "source": "Wikipedia",
+    "target": "Error management theory"
+  },
+  "Tachypsychia": {
+    "source": "Wikipedia",
+    "target": "Time perception"
+  },
+  "Just-world Hypothesis": {
+    "source": "Wikipedia",
+    "target": "Just-world fallacy"
+  },
+  "Misinformation effect": {
+    "source": "Wikipedia",
+    "target": "Misinformation effect"
+  },
+  "Anthropocentric thinking": {
+    "source": "Wikipedia",
+    "target": "Anthropocentrism"
+  },
+  "Take-the-best Heuristic": {
+    "source": "Wikipedia",
+    "target": "Take-the-best heuristic"
+  },
+  "Surrogation": {
+    "source": "Wikipedia",
+    "target": "Surrogation"
+  },
+  "Observer Expectancy Effect": {
+    "source": "Wikipedia",
+    "target": "Observer-expectancy effect"
+  },
+  "Rosy Retrospection": {
+    "source": "Wikipedia",
+    "target": "Rosy retrospection"
+  },
+  "Belief Perseverance": {
+    "source": "Wikipedia",
+    "target": "Belief perseverance"
+  },
+  "Third-person effect": {
+    "source": "Wikipedia",
+    "target": "Third-person effect"
+  },
+  "Social desirability bias": {
+    "source": "Wikipedia",
+    "target": "Social-desirability bias"
+  },
+  "Suggestibility": {
+    "source": "Wikipedia",
+    "target": "Suggestibility"
+  },
+  "Salience Bias": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/salience-bias"
+  },
+  "Persistence": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1080/09658211.2021.1873391"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "The Seven Sins of Memory"
+      }
+    ]
+  },
+  "Stereotyping": {
+    "source": "Wikipedia",
+    "target": "Stereotype"
+  },
+  "Cryptomnesia": {
+    "source": "Wikipedia",
+    "target": "Cryptomnesia"
+  },
+  "Endowment Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/endowment-effect"
+  },
+  "Worse-than-average effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1037/0022-3514.77.2.221"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Worse-than-average effect"
+      }
+    ]
+  },
+  "Pessimism bias": {
+    "source": "Wikipedia",
+    "target": "Optimism bias"
+  },
+  "Choice-supportive bias": {
+    "source": "Wikipedia",
+    "target": "Choice-supportive bias"
+  },
+  "Social comparison bias": {
+    "source": "Wikipedia",
+    "target": "Social comparison bias"
+  },
+  "Einstellung Effect": {
+    "source": "Wikipedia",
+    "target": "Einstellung effect"
+  },
+  "Not invented here": {
+    "source": "Wikipedia",
+    "target": "Not invented here"
+  },
+  "Fundamental Attribution Error": {
+    "source": "Wikipedia",
+    "target": "Fundamental attribution error"
+  },
+  "Self-relevance effect": {
+    "source": "Wikipedia",
+    "target": "Self-reference effect"
+  },
+  "Ostrich Effect": {
+    "source": "Wikipedia",
+    "target": "Ostrich effect"
+  },
+  "Authority Bias": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/authority-bias"
+  },
+  "Denomination effect": {
+    "source": "Wikipedia",
+    "target": "Denomination effect"
+  },
+  "List-length effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.3758/BF03195774"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Free recall"
+      }
+    ]
+  },
+  "Pluralistic Ignorance": {
+    "source": "Wikipedia",
+    "target": "Pluralistic ignorance"
+  },
+  "Fading affect bias": {
+    "source": "Wikipedia",
+    "target": "Fading affect bias"
+  },
+  "Unit bias": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1111/j.1467-9280.2006.01738.x"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "List of cognitive biases"
+      }
+    ]
+  },
+  "Part-list cueing effect": {
+    "source": "Wikipedia",
+    "target": "Memory inhibition"
+  },
+  "Bizarreness effect": {
+    "source": "Wikipedia",
+    "target": "Bizarreness effect"
+  },
+  "Money illusion": {
+    "source": "Wikipedia",
+    "target": "Money illusion"
+  },
+  "Mood-congruent memory bias": {
+    "source": "Wikipedia",
+    "target": "Mood congruence"
+  },
+  "Spacing Effect": {
+    "source": "Wikipedia",
+    "target": "Spacing effect"
+  },
+  "The Pygmalion effect": {
+    "source": "Wikipedia",
+    "target": "Pygmalion effect"
+  },
+  "Picture superiority effect": {
+    "source": "Wikipedia",
+    "target": "Picture superiority effect"
+  },
+  "Sexual Overperception Bias": {
+    "source": "Wikipedia",
+    "target": "Error management theory"
+  },
+  "Turkey illusion": {
+    "source": "Wikipedia",
+    "target": "Turkey illusion"
+  },
+  "IKEA Effect": {
+    "source": "Wikipedia",
+    "target": "IKEA effect"
+  },
+  "Risk compensation": {
+    "source": "Wikipedia",
+    "target": "Risk compensation"
+  },
+  "Bounded Rationality": {
+    "source": "Wikipedia",
+    "target": "Bounded rationality"
+  },
+  "End-of-history illusion": {
+    "source": "Wikipedia",
+    "target": "End-of-history illusion"
+  },
+  "Proportionality bias": {
+    "source": "Wikipedia",
+    "target": "Proportionality bias"
+  },
+  "Curse of knowledge": {
+    "source": "Wikipedia",
+    "target": "Curse of knowledge"
+  },
+  "Serial Position Effect": {
+    "source": "Wikipedia",
+    "target": "Serial-position effect"
+  },
+  "Self-serving Bias": {
+    "source": "Wikipedia",
+    "target": "Self-serving bias"
+  },
+  "Cross-race effect": {
+    "source": "Wikipedia",
+    "target": "Cross-race effect"
+  },
+  "Levels of Processing": {
+    "source": "Wikipedia",
+    "target": "Levels of processing model"
+  },
+  "Halo Effect": {
+    "source": "Wikipedia",
+    "target": "Halo effect"
+  },
+  "Projection Bias": {
+    "sources": [
+      {
+        "source": "Wikipedia",
+        "target": "Projection bias"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Affective forecasting"
+      }
+    ]
+  },
+  "Processing difficulty effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1037/0096-3445.136.4.569"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Processing fluency"
+      }
+    ]
+  },
+  "Ben Franklin effect": {
+    "source": "Wikipedia",
+    "target": "Ben Franklin effect"
+  },
+  "Courtesy bias": {
+    "source": "Wikipedia",
+    "target": "Response bias"
+  },
+  "Mere Exposure Effect": {
+    "source": "Wikipedia",
+    "target": "Mere-exposure effect"
+  },
+  "Time-saving bias": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1017/S1930297500005337"
+      },
+      {
+        "source": "Wikipedia",
+        "target": "Time-saving bias"
+      }
+    ]
+  },
+  "Motonormativity": {
+    "source": "Wikipedia",
+    "target": "Motonormativity"
+  },
+  "Groupthink": {
+    "source": "Wikipedia",
+    "target": "Groupthink"
+  },
+  "Noble Edge Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/noble-edge-effect"
+  },
+  "Action Bias": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/action-bias"
+  },
+  "Barnum Effect": {
+    "source": "Wikipedia",
+    "target": "Barnum effect"
+  },
+  "Subadditivity effect": {
+    "source": "Wikipedia",
+    "target": "Subadditivity effect"
+  },
+  "Normalcy Bias": {
+    "source": "Wikipedia",
+    "target": "Normalcy bias"
+  },
+  "Cheerleader effect": {
+    "source": "Wikipedia",
+    "target": "Cheerleader effect"
+  },
+  "Distinction Bias": {
+    "source": "Wikipedia",
+    "target": "Distinction bias"
+  },
+  "Decision Fatigue": {
+    "source": "Wikipedia",
+    "target": "Decision fatigue"
+  },
+  "Framing Effect": {
+    "source": "Wikipedia",
+    "target": "Framing effect (psychology)"
+  },
+  "Effort heuristic": {
+    "source": "Wikipedia",
+    "target": "Effort heuristic"
+  },
+  "Interoception": {
+    "source": "Wikipedia",
+    "target": "Interoception"
+  },
+  "Phantom decoy effect": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.32470/CCN.2022.1257-0"
+      },
+      {
         "source": "Wikipedia",
         "target": "Decoy effect"
-    },
-    "Placement bias": {
+      }
+    ]
+  },
+  "Recency Effect": {
+    "source": "Wikipedia",
+    "target": "Serial-position effect"
+  },
+  "Regret Aversion": {
+    "sources": [
+      {
+        "source": "Crossref",
+        "target": "10.1006/obhd.1996.0013"
+      },
+      {
         "source": "Wikipedia",
-        "target": "Serial position effect"
-    },
-    "Quantification bias": {
-        "source": "Wikipedia",
-        "target": "McNamara fallacy"
-    },
-    "Shared information bias": {
-        "source": "Wikipedia",
-        "target": "Shared information bias"
-    },
-    "Teleological Bias": {
-        "source": "Wikipedia",
-        "target": "Teleology"
-    },
-    "Value selection bias": {
-        "source": "Wikipedia",
-        "target": "Selection bias"
-    },
-    "Bottom-Dollar Effect": {
-        "source": "Wikipedia",
-        "target": "Pain of paying"
-    },
-    "Bye-Now Effect": {
-        "source": "Wikipedia",
-        "target": "Present bias"
-    },
-    "False Consensus Effect": {
-        "source": "Wikipedia",
-        "target": "False consensus effect"
-    },
-    "Form function attribution bias": {
-        "source": "Wikipedia",
-        "target": "Form follows function"
-    },
-    "G. I. Joe fallacy": {
-        "source": "Wikipedia",
-        "target": "Value-action gap"
-    },
-    "Peak-end Rule": {
-        "source": "Wikipedia",
-        "target": "Peak–end rule"
-    }
+        "target": "Regret (decision theory)"
+      }
+    ]
+  },
+  "Telescoping Effect": {
+    "source": "Wikipedia",
+    "target": "Telescoping effect"
+  },
+  "Continued influence effect": {
+    "source": "Wikipedia",
+    "target": "Continued influence effect"
+  },
+  "Plant blindness": {
+    "source": "Wikipedia",
+    "target": "Plant blindness"
+  },
+  "Intentionality bias": {
+    "source": "Wikipedia",
+    "target": "Intentionality bias"
+  },
+  "Declinism": {
+    "source": "Wikipedia",
+    "target": "Declinism"
+  },
+  "Hard-easy effect": {
+    "source": "Wikipedia",
+    "target": "Hard–easy effect"
+  },
+  "Moral credential effect": {
+    "source": "Wikipedia",
+    "target": "Self-licensing"
+  },
+  "Hindsight Bias": {
+    "source": "Wikipedia",
+    "target": "Hindsight bias"
+  },
+  "Well travelled road effect": {
+    "source": "Wikipedia",
+    "target": "Well travelled road effect"
+  },
+  "Conjunction fallacy": {
+    "source": "Wikipedia",
+    "target": "Conjunction fallacy"
+  },
+  "Optimism Bias": {
+    "source": "Wikipedia",
+    "target": "Optimism bias"
+  },
+  "Cashless Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/cashless-effect"
+  },
+  "Insensitivity to sample size": {
+    "source": "Wikipedia",
+    "target": "Insensitivity to sample size"
+  },
+  "Loss Aversion": {
+    "source": "Wikipedia",
+    "target": "Loss aversion"
+  },
+  "Outcome bias": {
+    "source": "Wikipedia",
+    "target": "Outcome bias"
+  },
+  "Contrast effect": {
+    "source": "Wikipedia",
+    "target": "Contrast effect"
+  },
+  "Illusion of asymmetric insight": {
+    "source": "Wikipedia",
+    "target": "Illusion of asymmetric insight"
+  },
+  "Illusory superiority": {
+    "source": "Wikipedia",
+    "target": "Illusory superiority"
+  },
+  "Hot Hand Fallacy": {
+    "source": "Wikipedia",
+    "target": "Hot hand"
+  },
+  "Availability cascade": {
+    "source": "Wikipedia",
+    "target": "Availability cascade"
+  },
+  "Next-in-line effect": {
+    "source": "Wikipedia",
+    "target": "Next-in-line effect"
+  },
+  "Assumed similarity bias": {
+    "source": "Wikipedia",
+    "target": "False consensus effect"
+  },
+  "Functional Fixedness": {
+    "source": "Wikipedia",
+    "target": "Functional fixedness"
+  },
+  "Ballot order effect": {
+    "source": "Wikipedia",
+    "target": "Ballot order effect"
+  },
+  "Common source bias": {
+    "source": "Wikipedia",
+    "target": "Common source bias"
+  },
+  "Leveling and Sharpening": {
+    "source": "Wikipedia",
+    "target": "Leveling and sharpening"
+  },
+  "Restraint Bias": {
+    "source": "Wikipedia",
+    "target": "Restraint bias"
+  },
+  "Euphoric recall": {
+    "source": "Wikipedia",
+    "target": "Euphoric recall"
+  },
+  "Apophenia": {
+    "source": "Wikipedia",
+    "target": "Apophenia"
+  },
+  "Cognitive Dissonance": {
+    "source": "Wikipedia",
+    "target": "Cognitive dissonance"
+  },
+  "Ambiguity Effect": {
+    "source": "Wikipedia",
+    "target": "Ambiguity effect"
+  },
+  "Identifiable Victim Effect": {
+    "source": "Wikipedia",
+    "target": "Identifiable victim effect"
+  },
+  "In-group Bias": {
+    "source": "Wikipedia",
+    "target": "In-group favoritism"
+  },
+  "Availability Heuristic": {
+    "source": "Wikipedia",
+    "target": "Availability heuristic"
+  },
+  "Subjective validation": {
+    "source": "Wikipedia",
+    "target": "Subjective validation"
+  },
+  "Selection bias": {
+    "source": "Wikipedia",
+    "target": "Selection bias"
+  },
+  "Automation Bias": {
+    "source": "Wikipedia",
+    "target": "Automation bias"
+  },
+  "Unconscious bias": {
+    "source": "Wikipedia",
+    "target": "Implicit stereotype"
+  },
+  "Mental Accounting": {
+    "source": "Wikipedia",
+    "target": "Mental accounting"
+  },
+  "Choice Overload": {
+    "source": "Wikipedia",
+    "target": "Overchoice"
+  },
+  "Negativity Bias": {
+    "source": "Wikipedia",
+    "target": "Negativity bias"
+  },
+  "Pro-innovation bias": {
+    "source": "Wikipedia",
+    "target": "Pro-innovation bias"
+  },
+  "Google Effect": {
+    "source": "Wikipedia",
+    "target": "Digital amnesia"
+  },
+  "Messenger Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/messenger-effect"
+  },
+  "Illusion of Validity": {
+    "source": "Wikipedia",
+    "target": "Illusion of validity"
+  },
+  "Affect Heuristic": {
+    "source": "Wikipedia",
+    "target": "Affect heuristic"
+  },
+  "Bias blind spot": {
+    "source": "Wikipedia",
+    "target": "Bias blind spot"
+  },
+  "Moral luck": {
+    "source": "Wikipedia",
+    "target": "Moral luck"
+  },
+  "Heuristics": {
+    "source": "Wikipedia",
+    "target": "Heuristic"
+  },
+  "False memory": {
+    "source": "Wikipedia",
+    "target": "False memory"
+  },
+  "Repetition blindness": {
+    "source": "Wikipedia",
+    "target": "Repetition blindness"
+  },
+  "Recency illusion": {
+    "source": "Wikipedia",
+    "target": "Recency illusion"
+  },
+  "Category Size Bias": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/category-size-bias"
+  },
+  "Bundling Bias": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/bundling-bias"
+  },
+  "Zero Risk Bias": {
+    "source": "Wikipedia",
+    "target": "Zero-risk bias"
+  },
+  "Impostor Syndrome": {
+    "source": "Wikipedia",
+    "target": "Impostor syndrome"
+  },
+  "Plan continuation bias": {
+    "source": "Wikipedia",
+    "target": "Sunk cost"
+  },
+  "Bikeshedding": {
+    "source": "Wikipedia",
+    "target": "Law of triviality"
+  },
+  "Zero-sum bias": {
+    "source": "Wikipedia",
+    "target": "Zero-sum thinking"
+  },
+  "Omission Bias": {
+    "source": "Wikipedia",
+    "target": "Omission bias"
+  },
+  "Zeigarnik effect": {
+    "source": "Wikipedia",
+    "target": "Zeigarnik effect"
+  },
+  "Attentional Bias": {
+    "source": "Wikipedia",
+    "target": "Attentional bias"
+  },
+  "Saying is believing effect": {
+    "source": "Crossref",
+    "target": "10.1016/0022-1031(78)90032-X"
+  },
+  "Reactance": {
+    "source": "Wikipedia",
+    "target": "Reactance"
+  },
+  "Duration neglect": {
+    "source": "Wikipedia",
+    "target": "Duration neglect"
+  },
+  "Illusion of Control": {
+    "source": "Wikipedia",
+    "target": "Illusion of control"
+  },
+  "Less-is-Better Effect": {
+    "source": "Wikipedia",
+    "target": "Less-is-better effect"
+  },
+  "Source Confusion": {
+    "source": "Wikipedia",
+    "target": "Source amnesia"
+  },
+  "Fluency heuristic": {
+    "source": "Wikipedia",
+    "target": "Fluency heuristic"
+  },
+  "Bandwagon Effect": {
+    "source": "Wikipedia",
+    "target": "Bandwagon effect"
+  },
+  "Default effect": {
+    "source": "Wikipedia",
+    "target": "Default effect"
+  },
+  "Memory inhibition": {
+    "source": "Wikipedia",
+    "target": "Memory inhibition"
+  },
+  "Childhood amnesia": {
+    "source": "Wikipedia",
+    "target": "Childhood amnesia"
+  },
+  "Boundary extension": {
+    "source": "Wikipedia",
+    "target": "Boundary extension"
+  },
+  "Base Rate Fallacy": {
+    "source": "Wikipedia",
+    "target": "Base rate fallacy"
+  },
+  "Overjustification Effect": {
+    "source": "Wikipedia",
+    "target": "Overjustification effect"
+  },
+  "Additive bias": {
+    "source": "Wikipedia",
+    "target": "Additive bias"
+  },
+  "Nostalgia Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/nostalgia-effect"
+  },
+  "Gamblers Fallacy": {
+    "source": "Wikipedia",
+    "target": "Gambler's fallacy"
+  },
+  "The Sunk Cost Fallacy": {
+    "source": "Wikipedia",
+    "target": "Sunk cost"
+  },
+  "Social cryptomnesia": {
+    "source": "Wikipedia",
+    "target": "Social cryptomnesia"
+  },
+  "Modality effect": {
+    "source": "Wikipedia",
+    "target": "Modality effect"
+  },
+  "Lag Effect": {
+    "source": "External",
+    "target": "https://thedecisionlab.com/biases/lag-effect"
+  },
+  "Priming": {
+    "source": "Wikipedia",
+    "target": "Priming"
+  },
+  "Group attribution error": {
+    "source": "Wikipedia",
+    "target": "Group attribution error"
+  },
+  "Social Norms": {
+    "source": "Wikipedia",
+    "target": "Social norm"
+  },
+  "Spotlight Effect": {
+    "source": "Wikipedia",
+    "target": "Spotlight effect"
+  },
+  "Survivorship Bias": {
+    "source": "Wikipedia",
+    "target": "Survivorship bias"
+  },
+  "Groupshift": {
+    "source": "Wikipedia",
+    "target": "Groupshift"
+  },
+  "System justification": {
+    "source": "Wikipedia",
+    "target": "System justification theory"
+  },
+  "Naive Realism": {
+    "source": "Wikipedia",
+    "target": "Naïve realism"
+  },
+  "Reactive devaluation": {
+    "source": "Wikipedia",
+    "target": "Reactive devaluation"
+  },
+  "Probability matching": {
+    "source": "Wikipedia",
+    "target": "Probability matching"
+  },
+  "Women are wonderful effect": {
+    "source": "Wikipedia",
+    "target": "Women-are-wonderful effect"
+  },
+  "Trait ascription bias": {
+    "source": "Wikipedia",
+    "target": "Trait ascription bias"
+  },
+  "Backfire effect": {
+    "source": "Wikipedia",
+    "target": "Belief perseverance"
+  },
+  "Illusion of explanatory depth": {
+    "source": "Wikipedia",
+    "target": "Illusion of explanatory depth"
+  },
+  "Agent detection bias": {
+    "source": "Wikipedia",
+    "target": "Agent detection"
+  },
+  "Decoy Effect": {
+    "source": "Wikipedia",
+    "target": "Decoy effect"
+  },
+  "Cue-dependent forgetting": {
+    "source": "Wikipedia",
+    "target": "Cue-dependent forgetting"
+  },
+  "Anthropomorphism": {
+    "source": "Wikipedia",
+    "target": "Anthropomorphism"
+  }
 }

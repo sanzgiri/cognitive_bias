@@ -16,3 +16,8 @@ build/
 mental_models_reference/
 failures.txt
 tmp/
+reports/
+
+# Local agent state
+.knowledge/
+.taskboard.json

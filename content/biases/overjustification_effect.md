@@ -6,37 +6,54 @@ subcategory: "Motivation"
 domain_tags: "psychology; motivation; behavior"
 short_definition: "The tendency for extrinsic incentives to reduce intrinsic motivation."
 wiki_url: "https://en.wikipedia.org/wiki/Overjustification_effect"
+source_url: "https://en.wikipedia.org/wiki/Overjustification_effect"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-13T02:00:49.843249+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **The Overjustification Effect: Extrinsic Incentives and Their Impact on Intrinsic Motivation**
+## Definition
 
-The Overjustification Effect, a phenomenon in behavioral science, is the tendency for extrinsic incentives like money or prizes to diminish a person's intrinsic motivation towards a task. This effect, also known as motivational "crowding out," suggests that offering rewards for previously unrewarded activities can lead to a shift from intrinsic to extrinsic motivation, potentially undermining pre-existing intrinsic motivation [1].
+The overjustification effect is a psychological phenomenon wherein the introduction of expected external incentives, such as monetary payments or prizes, for an activity that is already intrinsically rewarding leads to a reduction in a person’s intrinsic motivation to perform that activity. This concept is fundamentally understood through the interaction between intrinsic and extrinsic motivation, where external rewards may undermine pre-existing intrinsic interest. This process is frequently described in psychological literature as motivational "crowding out." The effect has been extensively discussed in research involving psychologists Edward Deci and Mark Lepper. Once these external rewards are removed, individuals often exhibit a reduced interest in the activity, a phenomenon attributed to cognitive re-evaluation, although the magnitude of this effect varies significantly depending on contextual factors.
 
-**What it is:**
-At its core, the Overjustification Effect occurs when an external reward interferes with, or "crowds out," an individual's internal drive to perform a task for its inherent satisfaction. Once rewards are removed, the initial intrinsic motivation often fails to return, necessitating continuous external incentives to maintain engagement [1].
+## How it works
 
-**Why it happens:**
-The Overjustification Effect can be understood through evolutionary, cognitive, and social perspectives. From an evolutionary standpoint, our ancestors were more likely to survive if they pursued tasks for their intrinsic value rather than the promise of rewards [2]. Cognitively, when extrinsic incentives are introduced, individuals may interpret their behavior as motivated solely by the reward, shifting motivation from intrinsic to extrinsic [3]. Socially, external rewards can signal that the task is not inherently valuable or enjoyable, reducing the perceived autonomy and competence, which in turn decreases intrinsic motivation [3].
+Several theoretical frameworks explain the mechanisms behind the overjustification effect, primarily focusing on the distinction between intrinsic motivation (engaging in an activity without external reward contingencies) and extrinsic motivation (engaging in an activity due to external control or rewards).
 
-**Examples:**
-1. In a 1971 study by Edward Deci and colleagues, subjects who were initially interested in solving puzzles spent significantly less time doing so when offered monetary rewards on subsequent days, demonstrating the Overjustification Effect [4].
-2. Researchers at Southern Methodist University found that offering financial rewards for competence in a word game decreased intrinsic motivation, but only if the rewards did not reflect performance [5].
-3. Richard Titmuss's theory that paying for blood donations might decrease the supply of donors was supported by a field experiment where women were less likely to donate when offered payment [6]. However, this effect was eliminated when donors had the option to contribute to charity instead.
+Self-perception theory, developed by Daryl Bem, suggests that individuals infer their own internal states based on external conditions. When a salient external incentive is present, people may attribute their behavior to that external cause rather than to intrinsic interest. This self-inference is particularly likely when external constraints are strong or internal cues are weak. Consequently, the activity is reinterpreted as being performed for the reward rather than for inherent enjoyment. Over time, this shifts motivation from intrinsic to extrinsic. A classic illustration involves an experiment by Leon Festinger and James M. Carlsmith (1959), where participants paid only $1 to describe a boring task as enjoyable rated it as more fun than those paid $20. The low-payment group ruled out financial incentive as the primary motivator, inferring genuine interest instead; conversely, high-payment groups attributed their behavior to the reward.
 
-**How to avoid it:**
-To mitigate the Overjustification Effect, emphasis should be placed on fostering intrinsic motivation through autonomy, competence, and relatedness [7]. Here are some practical strategies:
-  1. Provide opportunities for choice and self-determination, allowing individuals to take ownership of their tasks.
-  2. Offer feedback that focuses on progress and personal growth rather than rewards or punishments.
-  3. Encourage collaboration and social connections related to the task, promoting a sense of belonging and increased intrinsic motivation [8].
-  4. Use rewards sparingly and as an enhancement rather than the primary motivator for tasks that already hold inherent interest [9].
+Cognitive evaluation theory, a sub-theory of self-determination theory developed by Deci and colleagues, proposes that intrinsic motivation is shaped by an individual’s perceived locus of causality (PLOC)—whether they feel free to follow inner interests—and their experience of autonomy and competence. External rewards can shift this PLOC. If rewards are perceived as controlling, they diminish feelings of self-control and competence, thereby reducing intrinsic motivation. However, if rewards provide positive information about competence, intrinsic motivation may increase. This framework clarifies why the overjustification effect is not universal; it depends on whether rewards are perceived as supporting or constraining basic psychological needs.
 
-**References:**
-1. [Wikipedia Entry](https://en.wikipedia.org/wiki/Overjustification_effect)
-2. Deci, E. L., & Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Plenum Press.
-3. Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78.
-4. Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627-668.
-5. Lepper, M. R., Greene, D., & Nisbett, R. E. (1973). Undermining children's intrinsic interest with extrinsic reward: A test of the overjustification hypothesis. Journal of Personality and Social Psychology, 26(1), 129-137.
-6. Titmuss, R. M. (1970). The giving of blood: Voluntarism and income. British Journal of Sociology, 21(4), 410-420.
-7. Deci, E. L., & Ryan, R. M. (2008). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. In Handbook of positive psychology (2nd ed., pp. 503-519). Wiley.
-8. Csikszentmihalyi, M., & Rathunde, K. (1993). Optimal motivation in sport: The role of intrinsic and extrinsic rewards. Journal of Sport and Exercise Psychology, 15(4), 325-344.
-9. Amabile, T. M. (1985). The complexity of intrinsic motivation. Psychological Bulletin, 97(2), 267-285.
+Self-determination theory further distinguishes between forms of extrinsic motivation, ranging from external regulation to more autonomous forms like identified regulation. It suggests that the impact of rewards depends on how behaviors are internalized and experienced as self-determined. Research indicates that managerial autonomy support can lead to positive work attitudes, suggesting that the overjustification effect is contingent on whether the reward structure supports or undermines autonomy.
+
+## Evidence and limitations
+
+Empirical research demonstrates that the impact of external rewards relies heavily on how they are structured and interpreted. In a seminal 1971 laboratory experiment, Edward Deci and colleagues found that subjects paid to solve puzzles spent significantly less time playing with them during unpaid breaks compared to a control group, indicating reduced intrinsic motivation. Similarly, a study at Southern Methodist University involving female university students showed that when rewards did not reflect competence (e.g., payment for completion rather than performance), higher rewards led to less intrinsic motivation. Conversely, when rewards reflected competence, they enhanced interest.
+
+Field experiments also provide evidence. Richard Titmuss’s hypothesis regarding blood donation was tested in a study where small payments halved the number of female donors, though offering a charitable contribution option eliminated this effect. In volunteering contexts, survey data revealed that small financial payments reduced volunteer hours among Swiss citizens compared to unpaid volunteers.
+
+However, significant limitations and ambiguities exist. Critics such as Eisenberger and Cameron (1996) argue that laboratory studies often lack ecological validity. The artificial withdrawal of incentives in lab settings does not reflect real-world employment or social structures. Furthermore, the dependent measures used, such as free time spent on a task, may be weaker indicators than self-reports of interest. Methodological differences also play a role; three-session designs (baseline, reward, no reward) may yield different results than one-session designs due to participants' recall of initial enjoyment. Additionally, the construct of intrinsic motivation itself is broadly defined, and observed decreases may reflect a reorganization of meaning rather than a true loss of interest. There is also limited evidence regarding the long-term effects of rewards on intrinsic motivation.
+
+## Examples
+
+The overjustification effect manifests in various domains:
+
+*   **Education:** School programs offering money or prizes for reading have been criticized for potentially undermining spontaneous interest in learning. However, studies on specific programs like Pizza Hut’s "Book It!" found that participation neither increased nor decreased reading motivation, suggesting that rewards may encourage necessary skills even if they do not boost intrinsic love for the subject.
+*   **Workplace:** Introducing merit pay programs in non-profits has been linked to decreased feelings of autonomy and intrinsic motivation. Pay-for-performance plans have also been associated with lower well-being among blue-collar workers, particularly in monotonous jobs, unless the rewards convey clear information about competence.
+*   **Gamification:** Critics argue that gamified contexts using points or badges may backfire if they fail to meet innate psychological needs for relatedness, autonomy, and competence, thereby reducing intrinsic interest in the underlying activity.
+*   **Crowdsourcing:** Websites offering monetary rewards for user-generated content risk causing contributors to stop contributing once the reward is removed or deemed insufficient, as seen in surveys of Amazon Mechanical Turk participants who are driven more by intrinsic motivations than meager compensation.
+*   **Sports:** The effect has been linked to professional athletes whose performance diminished after signing lucrative contracts, suggesting that financial incentives may have shifted their focus from the game itself to the monetary reward.
+
+## How to reduce its influence
+
+To mitigate the overjustification effect, interventions should focus on preserving autonomy and competence while minimizing the perception of external control.
+
+1.  **Leverage Initial Interest:** Rewards are less likely to undermine motivation if the task already holds high intrinsic interest. Conversely, for tasks with low initial interest, tangible rewards may actually increase subsequent motivation by providing an entry point.
+2.  **Modify Reward Structure:** Task-contingent rewards (payment for simply doing a task) are more likely to be perceived as controlling and thus undermine motivation. Performance-contingent rewards can maintain or enhance motivation if they provide positive informational feedback about competence rather than feeling coercive. Non-contingent rewards, such as unexpected bonuses, generally do not affect intrinsic motivation negatively.
+3.  **Support Autonomy:** In organizational settings, providing options, acknowledging perspectives, and cultivating self-initiation helps employees internalize goals. This aligns with self-determination theory, which suggests that autonomy-supportive environments reduce the negative impact of extrinsic factors.
+4.  **Contextual Framing:** In contexts like volunteering or blood donation, allowing individuals to choose between monetary compensation and charitable donations can eliminate the crowding-out effect, as it restores a sense of agency and aligns the action with personal values rather than pure financial gain.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/Overjustification_effect)

@@ -4,11 +4,16 @@ import os
 import time
 import argparse
 import wikipediaapi
-from urllib.parse import urlparse, unquote
 
-# Configuration
-OLLAMA_API_URL = "http://localhost:11434/api/generate"
-DEFAULT_MODEL = "mistral"
+try:
+    from .content_utils import write_article
+except ImportError:  # Direct script execution: uv run scripts/generate_content.py
+    from content_utils import write_article
+
+# Configuration. Environment variables make local/LAN and hosted Ollama
+# endpoints interchangeable without editing source code.
+OLLAMA_API_URL = os.environ.get("OLLAMA_API_URL", "http://localhost:11434/api/generate")
+DEFAULT_MODEL = os.environ.get("OLLAMA_MODEL", "qwen3.6:35b-a3b")
 CONTENT_DIR = "content/biases"
 INPUT_FILE = "Master_Cognitive_Biases_Complete_Full.csv"
 
@@ -129,22 +134,16 @@ def main():
                 f.write(f"{name},Generation Error\n")
             continue
             
-        # 3. Create Frontmatter and Save
-        frontmatter = f"""---
-title: "{name}"
-bias_id: "{bias_id}"
-category: "{row['category']}"
-subcategory: "{row['subcategory']}"
-domain_tags: "{row['domain_tags']}"
-short_definition: "{row['short_definition']}"
-wiki_url: "{wiki_url}"
----
+        # 3. Write safely encoded frontmatter and content.
+        write_article(
+            output_path,
+            row,
+            summary,
+            wiki_url,
+            model=args.model,
+            source_name="Wikipedia",
+        )
 
-"""
-        with open(output_path, 'w') as f:
-            f.write(frontmatter)
-            f.write(summary)
-            
         print(f"  - Saved to {output_path}")
         
         # Sleep briefly

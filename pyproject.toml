@@ -1,7 +1,7 @@
 [project]
 name = "cognitive-bias"
 version = "0.1.0"
-description = "Add your description here"
+description = "Content pipeline for the Cognitive Bias Encyclopedia"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

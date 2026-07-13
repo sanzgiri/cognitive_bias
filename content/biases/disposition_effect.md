@@ -6,35 +6,59 @@ subcategory: "Investment"
 domain_tags: "investing; finance; psychology"
 short_definition: "The tendency to sell winning investments too early and hold losing investments too long."
 wiki_url: "https://en.wikipedia.org/wiki/Disposition_effect"
+source_url: "https://en.wikipedia.org/wiki/Disposition_effect"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-12T23:16:00.884702+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **Disposition Effect**
+## Definition
 
-The Disposition Effect is a cognitive bias that manifests in the behavior of investors, leading them to sell their winning investments too early and hold onto losing investments longer than they should. This bias, first coined by Hersh Shefrin and Meir Statman in 1985, is one of the most studied investor behavior patterns in the modern behavioral finance literature.
+The disposition effect is defined as the tendency, or disposition, of investors to sell their winning positions too early and to hold their losing positions too long. It stands as one of the first and most extensively studied investor behavior patterns documented within modern behavioral finance literature. While often described simply as a preference-driven predisposition, the phenomenon is complex; it is rooted in investors’ preferences but need not be rooted in their beliefs. The combination of these preferences and beliefs drives behavior, meaning that while investors may have a predisposition to exhibit this effect, they do not always behave in accordance with it. For instance, investors who are predisposed to the disposition effect might sell their losers when they panic, demonstrating that belief revisions can significantly impact trading outcomes.
 
-**What it is**
+## How it works
 
-At its core, the Disposition Effect arises from a combination of four psychological factors: loss aversion, mental accounting, regret avoidance, and self-control. Loss aversion refers to the tendency for people to prefer avoiding losses over acquiring equivalent gains, as proposed by prospect theory. Mental accounting involves internal tracking of securities' performance relative to their original purchase price. Regret avoidance is linked to feelings of pride and regret associated with investment decisions, while self-control relates to internal conflicts about when to sell a position and strategies for managing those conflicts.
+The psychological components underlying the disposition effect were first identified by Hersh Shefrin and Meir Statman in 1985. They argued that the effect is a "psychological phenomenon" composed of four distinct elements, none of which alone generates the full effect: loss aversion, mental accounting, regret avoidance, and self-control.
 
-**Why it happens**
+Loss aversion relates to the aversion to accepting a sure loss, as expressed by the value function and associated reference point in prospect theory. Mental accounting involves the internal tracking of securities performance relative to the original purchase price. Regret avoidance concerns the emotions of pride, regret, and responsibility for decision outcomes. Finally, self-control addresses the internal conflicts between thoughts and feelings about when to sell a position.
 
-The Disposition Effect can be traced back to both evolutionary and cognitive reasons. From an evolutionary perspective, our ancestors were more likely to survive if they clung onto resources that could provide immediate benefits (i.e., losing investments) rather than giving them up for potentially greater gains in the future (i.e., winning investments). Cognitively, people tend to overweight losses and underweight gains, making it emotionally challenging to sell winners and hold onto losers.
+A key mechanism is the concept of "realized utility." Disposition effect behavior generates positive emotions such as pride and negative emotions such as regret. These emotions are components of realized utility that lie outside the neoclassical perspective, which attaches utility only to monetary outcomes. Regret is often compounded by having taken responsibility for a decision and having to admit to oneself that a mistake was made. This pain or pleasure is generated specifically when a mental account is closed. Closing an account alters the status of a gain or loss from being a paper gain or loss to being a realized gain or loss, respectively.
 
-**Examples**
+Consequently, investors often exhibit "get-evenitis," a desire to break even in order to avoid an outcome in the domain of losses. This leads to risk-seeking conduct by retaining losers because they dislike losses and fear preventing them. Conversely, investors display risk-averse conduct by selling winners to lock in money. However, prospect theory suggests that accepting a certain loss less in absolute value than the certainty equivalent is preferable to facing a risky prospect; thus, accepting a risky loss is at odds with disposition effect behavior.
 
-1. In business, the Disposition Effect can lead companies to hang on to struggling divisions or projects longer than necessary, while selling off successful ones too early. This can result in missed opportunities for growth and increased financial risks.
-2. In daily life, individuals may hold onto worn-out clothing items or outdated electronics, despite having new replacements, due to feelings of attachment or reluctance to accept a loss. On the other hand, they might sell valuable assets at a discount without considering their long-term potential gains.
-3. Historically, the dot-com bubble in the late 1990s exemplifies the Disposition Effect. Many investors sold their winning tech stocks too early, fearing a market crash, while holding onto losing investments longer than they should have.
+## Evidence and limitations
 
-**How to avoid it**
+Empirical evidence for the disposition effect has been documented across various markets and investor types. Terrance Odean’s 1998 study of 10,000 customer accounts at a discount brokerage house found that, on average, a stock that was up in value was almost 60% more likely to be sold than a stock that was down in value. Odean operationalized the effect through the inequality PGR (proportion of gains realized) > PLR (proportion of losses realized). Outside of December, PGR was approximately 14.8%, while PLR was 9.8%.
 
-To mitigate the Disposition Effect, investors can employ several strategies:
+However, the disposition effect is not universal and can be mitigated by specific contexts. In December, the pattern often reverses due to tax-loss selling strategies. Odean found that in December, losses were realized at a more rapid rate than gains: PGR fell to 10.8% while PLR rose to 12.8%. Similarly, Grinblatt and Keloharju (2001) found using Finnish data that investors are 36% more likely to sell extreme losers in December than during the rest of the year, though most delay this until the last eight trading days.
 
-1. Emotional detachment: Avoid forming emotional attachments to investments and view them as impersonal assets.
-2. Diversification: Spreading investments across various asset classes reduces the impact of individual wins or losses.
-3. Implementing stop-loss orders: Automatically selling an investment once it reaches a predetermined loss limit can help avoid holding onto losers too long.
-4. Using a systematic selling strategy: Regularly selling a portion of winning investments can help prevent the urge to sell them prematurely.
-5. Seeking advice from financial advisors: Third-party nudges, such as framing language or suggestions for transferring assets between mental accounts, can help address self-control conflicts.
+The effect impacts both individual and professional investors. Frazzini (2006) found that mutual fund managers exhibit the disposition effect, though to a lesser degree than individual investors. Underperforming managers appear as prone to the effect as individuals, with underperforming funds being 1.7 times more likely to realize a paper gain than a paper loss. Barber et al. (2006) reported that Taiwanese investors are approximately twice as likely to sell winners relative to losers, and that individual investors, corporations, and dealers are reluctant to realize losses, whereas mutual funds and foreigners are not.
 
-**References**
-- [Wikipedia Entry](https://en.wikipedia.org/wiki/Disposition_effect)
+Limitations and counter-evidence exist. Ben-David and Hirshleifer (2012) suggest there is little evidence of an upward jump in selling at zero profits, indicating that the effect may not be driven by a simple direct preference for selling stocks with gains versus losses, but rather by belief revisions. Additionally, Dacey and Zielonka showed that greater stock price volatility makes investors more prone to sell losers, contrary to the standard disposition effect, which explains panic selling during market collapses. Furthermore, Feng and Seasholes (2005) found that sophisticated investors holding more stocks are 67% less prone to the disposition effect than the average investor.
+
+## Examples
+
+The disposition effect manifests in various financial contexts, influencing both individual trading and broader market dynamics.
+
+In the stock market, the effect generates short-term momentum. Because investors sell winners early but ride losers, prices revert to fundamental value more slowly. Grinblatt and Han (2004) concluded that for U.S. stocks, the capital gains overhang explains short-term momentum completely in a statistical sense. They constructed a measure for this overhang, where stocks with large positive overhangs carry the potential for investors to act on the disposition effect.
+
+In futures trading, Locke and Mann (2005) analyzed how susceptibility to the disposition effect correlates with success. They found that disposition-prone traders tend to take on much more risk to achieve profits, and this tendency is negatively correlated with future income. The ratio of daily trading income to value at risk (RAP) was stronger for this correlation than income alone.
+
+In mutual funds, Wermers (2003) analyzed the separation of outperforming and underperforming funds. A key distinguishing factor is cash flow coupled with momentum investing. Underperforming funds ride recent losers and are reluctant to replace them with recent winners. In contrast, outperforming funds hold recent winners and capitalize on momentum with new cash inflows. Top quintile funds experience significant cash inflows, while bottom quintile funds experience outflows.
+
+In real estate, disposition effects have also been discovered, indicating the phenomenon extends beyond liquid securities. Additionally, the effect is linked to pricing phenomena such as post-earnings announcement drift.
+
+## How to reduce its influence
+
+Several techniques and mental frameworks can mitigate the influence of the disposition effect.
+
+Shefrin and Statman discussed techniques to address self-control challenges, including "nudges" from third parties like financial advisors. An example is using framing language such as “transfer your assets.” This avoids the mental operation of closing an account and experiencing the pain of regret. Another technique is a self-nudge, such as using stop-loss orders, which addresses the desire to break even.
+
+Investors can also employ "hedonic framing," a mental approach where people perceive gains and losses differently based on presentation. Investors might force themselves to think of a single large gain as several smaller gains, or a number of smaller losses as a single large loss. In cases of combined major loss and minor gain, thinking of them separately may help. Similarly, investors show a reversed disposition effect when framed to think of their investment as progress toward a specific goal rather than a generic investment.
+
+From a strategic perspective, recognizing the tax implications can reverse the effect temporarily. As noted in December, reframing decision problems for tax-loss selling can mitigate or reverse the tendency to hold losers. Additionally, increasing sophistication and holding a diversified portfolio of stocks has been shown to reduce susceptibility to the effect.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/disposition_effect)

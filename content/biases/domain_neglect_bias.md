@@ -4,47 +4,45 @@ bias_id: "domain_neglect_bias"
 category: "Judgment"
 subcategory: "Perception"
 domain_tags: "psychology; reasoning; expertise"
-short_definition: "The tendency to ignore domain-specific knowledge when solving problems in an unfamiliar domain."
-wiki_url: "https://en.wikipedia.org/wiki/Transfer_of_learning"
+short_definition: "Domain neglect bias is a failure to recognize that the same underlying method or concept applies across domains with different surface features."
+wiki_url: "https://doi.org/10.1109/TE.2022.3218013"
+source_url: "https://doi.org/10.1109/TE.2022.3218013"
+source_name: "Crossref"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-13T01:44:59.072572+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- Domain Neglect Bias
-----------------------
+## Definition
 
-### Definition
+Domain neglect bias is a cognitive phenomenon wherein learners or practitioners fail to recognize that the same underlying method, concept, or structural principle applies across different domains that possess distinct surface features. This bias is particularly prevalent in educational contexts involving interdisciplinary subjects, such as machine learning education, where abstract mathematical or algorithmic concepts must be applied to diverse real-world scenarios. The core of the bias lies not in the inability to learn a specific domain, but in the failure to transfer knowledge horizontally across domains that appear superficially unrelated. For instance, a student might master an algorithm in one context but fail to identify its applicability in another, despite the underlying logic being identical. This definition corrects and expands upon the general understanding of the concept by emphasizing the educational and structural disconnect between surface-level differences and deep-level similarities.
 
-The domain neglect bias refers to the tendency for individuals to ignore domain-specific knowledge when solving problems in an unfamiliar domain. This cognitive bias occurs when people struggle to apply knowledge learned in one context to a new, seemingly similar context due to a lack of overlap in relevant conditions or procedures.
+## How it works
 
-### What it is
+The mechanism behind domain neglect bias is rooted in how humans categorize information and retrieve knowledge. When individuals encounter a problem, they often rely on surface features—such as the specific vocabulary, visual representation, or contextual setting—to identify which prior knowledge to apply. If the surface features of a new problem differ significantly from those of a previously learned problem, the cognitive link may not be activated, even if the deep structure (the underlying method or concept) is the same.
 
-The domain neglect bias is based on the theory of transfer of learning, which suggests that learning experiences can influence performance in new situations. Transfer of learning occurs when people apply information, strategies, and skills they have learned to a new situation or context. This process is integral to the learning experience but remains controversial due to debates over its prevalence, explanation, and existence.
+In the context of machine learning education, this occurs when students learn algorithms in isolation. For example, a student might learn a specific classification algorithm using health data. Later, when presented with a transportation problem that requires the exact same mathematical approach, the student may not recognize the connection because the domain (transportation vs. health) and the associated terminology are entirely different. The bias operates by creating artificial barriers between domains that are structurally similar. It prevents the abstraction of principles, causing learners to view knowledge as domain-specific rather than universal. This leads to a fragmented understanding where concepts are not integrated into a cohesive mental model but are instead stored in isolated silos based on their original context.
 
-The domain neglect bias arises from the challenge of identifying which specific elements had an effect on the learner at the time of learning. Elements can be conditions (environmental, physical, mental, or emotional) or procedures (sequences of events or information). The similarity of these elements between the original learning and new situation determines the degree of transfer.
+## Evidence and limitations
 
-### Why it happens
+Research into domain neglect bias has primarily emerged from studies in STEM education, particularly within the field of machine learning pedagogy. The primary evidence for this bias comes from observational and analytical studies conducted by researchers such as Koby Mike and Orit Hazzan. Their work highlights that students often struggle to transfer knowledge between domains like transportation and health when taught in traditional, siloed curricula. The evidence suggests that without explicit instruction on the commonalities between these domains, learners exhibit a significant gap in recognizing shared underlying methods.
 
-The domain neglect bias has roots in evolution, cognition, and learning theory. From an evolutionary perspective, our ancestors likely had to adapt quickly to changing environments and could not afford to rely solely on domain-specific knowledge when encountering unfamiliar situations. In terms of cognitive processes, the brain stores propositions (basic units of knowledge) in long-term memory, making recall and transfer context-dependent. Learning that takes place in varying contexts can create more links, encouraging generalization of skills or knowledge but also increasing the potential for domain neglect bias.
+However, it is important to acknowledge the limitations of the current evidence base. Much of the existing literature focuses specifically on higher education contexts and technical fields like computer science and engineering. Consequently, the generalizability of domain neglect bias to other educational levels or non-technical disciplines remains less documented. Furthermore, while the bias is well-documented in terms of its existence and impact on learning outcomes, there is limited quantitative data on the precise magnitude of the effect across different age groups or cultural backgrounds. The label itself may also be considered somewhat informal in broader psychological literature, often overlapping with concepts like "transfer of learning" or "context-dependent memory," though it specifically highlights the neglect of structural similarities due to domain differences. Therefore, while the phenomenon is recognized as a significant hurdle in interdisciplinary education, the breadth and depth of empirical support vary depending on the specific academic field being studied.
 
-### Examples
+## Examples
 
-1. Business: A software developer with extensive experience in Python may struggle to adapt to a new project requiring proficiency in Java due to the domain neglect bias. Despite having similarities between the two programming languages, the developer's previous learning is focused on Python, making it difficult to apply that knowledge effectively when faced with a new context.
-2. Daily Life: An individual who has lived in an urban environment for many years may find it challenging to adapt to rural life due to the domain neglect bias. Although both urban and rural settings share some commonalities, the differences in daily routines, social interactions, and available resources can lead to difficulties in adjusting to the new context.
-3. History: The Allied forces encountered significant challenges during the D-Day invasion in World War II due to domain neglect bias. Despite extensive training for amphibious landings, the soldiers were unprepared for the specific conditions they encountered on June 6, 1944, such as strong currents, hidden obstacles, and unexpected enemy defenses, leading to higher casualty rates than anticipated.
+A primary example of domain neglect bias is found in machine learning education where students are taught algorithms using data from one specific industry, such as healthcare. In this scenario, students might learn to use a decision tree algorithm to predict patient outcomes based on medical records. The surface features here include terms like "diagnosis," "symptoms," and "patient history."
 
-### How to avoid it
+Later, the same students are asked to apply machine learning to a transportation problem, such as predicting traffic congestion or optimizing delivery routes. Despite the fact that the mathematical structure of the decision tree algorithm remains unchanged, students often fail to recognize that they can use the same method. They may attempt to learn a new, potentially inefficient approach for the transportation context because the surface features—terms like "traffic flow," "vehicles," and "routes"—do not trigger the retrieval of the previously learned healthcare-based algorithm.
 
-To mitigate the domain neglect bias, individuals can employ several strategies:
+Another illustrative example involves the concept of normalization in data preprocessing. Students might learn to normalize data when working with financial datasets, where values range from thousands to millions. When later presented with a dataset containing sensor readings from industrial machinery, which also requires normalization but has different units and scales, they may overlook the necessity of this step or apply it incorrectly because they do not see the structural similarity between the financial and industrial domains.
 
-1. Mindful Learning: Paying attention to the specific elements that are common between learning situations and new contexts can help in transferring knowledge effectively.
-2. Active Recall: Regularly recalling and applying learned information in various contexts reinforces its connection in long-term memory, making it more readily available when needed.
-3. Abstraction: Identifying underlying principles, creating models, and finding analogies can help establish connections between learning and new concepts, increasing the likelihood of successful transfer.
-4. Experiential Learning: Engaging in experiences that closely resemble the target context can facilitate the transfer of learning by strengthening associations and reinforcing understanding of relevant elements.
+## How to reduce its influence
 
-### References
+To mitigate domain neglect bias, educators and practitioners must actively promote the recognition of deep structures over surface features. One effective strategy is explicit comparison instruction. This involves presenting problems from different domains side-by-side and highlighting their shared underlying methods. For example, in machine learning education, instructors can simultaneously teach how a specific algorithm applies to both health and transportation data, explicitly pointing out the identical mathematical steps involved despite the different contexts.
 
-- [Source Entry](https://en.wikipedia.org/wiki/Transfer_of_learning)
-- Corder, S. P. (1967). The significance of learners' errors. International Review of Applied Linguistics in Language Teaching, 5, 161–170.
-- Perkins, D. N., & Salomon, G. (1992). Transfer of learning. International Encyclopedia of Education (2nd ed.). Oxford, UK: Pergamon Press.
-- Salomon, G., & Perkins, D. N. (1989). Rocky roads to transfer: rethinking mechanisms of a neglected phenomenon. Educational Psychologist, 24, 113–142.
-- Tinberg, H. (2017). Teaching for Transfer: A passport for writing in new contexts. Peer Review, 19, 17–20.
-- Vignati R.(2009) Il transfer cognitivo nei processi di apprendimento: un paradigma del cambiamento e della creatività?
+Another approach is the use of varied examples during the learning phase. Instead of teaching an algorithm in isolation, educators should introduce it through multiple domains early on. This helps learners abstract the core concept from any single context, making it more portable. Additionally, encouraging students to articulate the underlying principles in their own words, rather than just memorizing domain-specific procedures, can strengthen their ability to transfer knowledge. Finally, fostering a mindset that views problems structurally rather than contextually is crucial. By training learners to ask "What is the core problem here?" rather than "What domain does this belong to?", the influence of domain neglect bias can be significantly reduced.
+
+## References
+
+- [Source 1: Crossref](https://doi.org/10.1109/TE.2022.3218013)

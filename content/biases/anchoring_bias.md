@@ -4,32 +4,47 @@ bias_id: "anchoring_bias"
 category: "Judgment"
 subcategory: "Estimation"
 domain_tags: "psychology; judgment; decision-making"
-short_definition: "A cognitive pattern or tendency called 'Anchoring Bias' that influences how people think or decide. It is typically classified under judgment biases. Within that domain, it is associated with estimation processes."
+short_definition: "Anchoring bias occurs when an individual's judgments or decisions are swayed by a reference point or anchor, even if that initial value is completely irrelevant or unrelated to the situation at hand."
 wiki_url: "https://en.wikipedia.org/wiki/Anchoring_effect"
+source_url: "https://en.wikipedia.org/wiki/Anchoring_effect"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-12T23:05:38.877466+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **Anchoring Bias: A Persistent Cognitive Pattern Influencing Judgments and Decisions**
+## Definition
 
-**Definition:**
-A cognitive pattern or tendency called 'Anchoring Bias' that influences how people think or decide. It is typically classified under judgment biases. Within that domain, it is associated with estimation processes, where an individual's judgments or decisions are swayed by a reference point or "anchor" which can be completely irrelevant.
+The anchoring effect is a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor," even if that initial value is completely irrelevant to the situation at hand. While often referred to as anchoring bias, the term describes a heuristic used to make estimates under uncertainty. The original description of this effect emerged from psychophysics, where it was observed that when judging stimuli along a continuum, individuals relied on the first and last stimuli for comparison, a process also known as "end anchoring." This concept was notably formalized in behavioral economics by Amos Tversky and Daniel Kahneman.
 
-**What it is:**
-Anchoring bias originated from the psychological phenomenon known as the anchoring effect, first observed in psychophysics and later formalized by Amos Tversky and Daniel Kahneman in behavioral economics. This heuristic aids individuals in making estimates under uncertainty. The bias occurs when an initial value (the anchor) influences subsequent judgments or decisions, even if the anchor is irrelevant or unrelated to the situation at hand. Both numeric and non-numeric anchors have been reported through research, with numeric anchoring affecting subsequent arguments, estimates, etc., and non-numeric anchoring observed in physical judgments involving length, weight, and volume.
+## How it works
 
-**Why it happens:**
-From an evolutionary standpoint, anchoring bias could be a byproduct of our brain's reliance on heuristics and mental shortcuts to conserve cognitive resources. The bias may also stem from our tendency to rely on the first information encountered as a starting point for further judgments or decisions. Socially, anchoring bias can arise due to peer pressure, authority figures, or cultural norms that influence individuals' perceptions and expectations.
+The most prevalent explanation for this phenomenon is the "anchoring-and-adjusting" heuristic, originally theorized by Tversky and Kahneman. According to this theory, individuals set an anchor based on available information—whether provided externally or self-generated—and use this value as a reference point to adjust their final answer. Inaccuracy arises because people typically adjust insufficiently, leaving their final guess closer to the anchor than it should be. For instance, when estimating the price of a drink, individuals may recall prices of similar items and base their estimate on that anchor, adjusting only slightly from there.
 
-**Examples:**
-1. **Business**: Anchoring bias is prevalent in sales negotiations, where the initial price offered serves as an anchor for subsequent counteroffers, making it difficult for parties to deviate significantly from this starting point.
-2. **Daily Life**: In a famous study by Dan Ariely, individuals were found to bid higher for items when their social security number's last digits were used as anchors, demonstrating the impact of seemingly irrelevant information on decision-making.
-3. **History**: Anchoring bias played a significant role in the Dotcom Bubble of the late 1990s, where inflated initial valuations (anchors) set unrealistic expectations for the growth and profitability of internet companies, leading to a subsequent market crash.
+An alternative explanation is "selective accessibility." This theory suggests that considering an anchor enhances the accessibility of information consistent with that anchor. When individuals evaluate other possibilities, they disproportionately consider anchor-consistent information, resulting in answers that align with the initial value. This process functions similarly to semantic priming, where the anchor acts as a prime for subsequent judgments.
 
-**How to avoid it:**
-Mitigating anchoring bias involves becoming aware of its presence and employing specific mental tools and strategies:
-1. **Consider the opposite (COS strategy)**: Depriving oneself of preexisting attitudes and beliefs by considering possibilities that contradict them can help limit decision bias.
-2. **Seek external information**: Gathering unbiased, objective data from credible sources can provide a more accurate perspective and counteract anchoring effects.
-3. **Challenge initial impressions**: Question the validity of the initial information or values and reassess them in light of subsequent evidence.
-4. **Avoid setting anchors oneself**: When making decisions, avoid providing others with initial reference points that could influence their judgments or choices.
+Other contributing factors include "extremeness aversion," where individuals avoid extreme options and thus make smaller adjustments from an anchor, and "attitude change," which posits that providing an anchor can generate favorable attitudes toward it, biasing subsequent judgments. Additionally, neuroscience research indicates that anchors engage distinct semantic and evaluative networks in the brain, with higher anchors associated with increased neural activity related to anticipatory attention.
 
-**References:**
-- [Source Entry](https://en.wikipedia.org/wiki/Anchoring_effect)
+## Evidence and limitations
+
+Experimental findings provide robust evidence for the anchoring effect across various domains. In a seminal study by Tversky and Kahneman, participants asked to compute a product of numbers within five seconds made estimates heavily influenced by the order of multiplication due to insufficient time to calculate the full answer. Similarly, in another study, participants who observed a roulette wheel stop on 10 guessed lower percentages for African countries in the UN than those who saw it stop on 65. Dan Ariely’s research further demonstrated that arbitrary anchors, such as the last two digits of a social security number, significantly influenced bidding behavior for unknown items, with higher digits leading to bids 60–120% higher.
+
+The effect is difficult to avoid. Studies show that even when participants are explicitly warned about anchoring or offered monetary incentives for accuracy, they remain susceptible. For example, students given implausible anchors regarding Mahatma Gandhi’s age still produced significantly different estimates based on those anchors. However, mitigation strategies exist; the "consider-the-opposite" (COS) strategy has been identified as the most reliable method for reducing bias by forcing individuals to consider opposing possibilities.
+
+Limitations in understanding the cause of anchoring persist, with no consensus on a single mechanism. Furthermore, while some studies using clearly random procedures failed to replicate effects, others have documented anchoring in real-world contexts such as real estate markets and stock-purchase decisions. The durability of anchoring is also notable, with effects remaining present even after delays of one week, suggesting they precede priming in duration.
+
+## Examples
+
+Anchoring manifests in diverse scenarios. In consumer behavior, an individual may be more likely to purchase a car if it is placed alongside a more expensive model, which serves as the anchor. In legal and judicial contexts, experienced legal professionals have been found susceptible to anchoring even when provided with arbitrary anchors unrelated to the case.
+
+In financial markets, anchoring influences stock-purchase decisions; an investor’s first stock purchase price can serve as an anchor for future purchases, potentially leading to less accumulated investment over time. In real estate, historical highs in house price indices have been used as anchors to predict current prices. Additionally, in negotiations, the first price offer sets a subjective anchor that determines the accepted starting point for subsequent counterbids.
+
+## How to reduce its influence
+
+Reducing the influence of anchoring bias is challenging but not impossible. The "consider-the-opposite" (COS) strategy is cited as the most reliable mitigation technique, involving asking individuals to consider possibilities opposite to their initial perceptions. This approach deprives the individual of preexisting attitudes and limits decision bias.
+
+Other factors that may reduce susceptibility include high cognitive ability in reflective individuals, who are more likely to identify and correct for insufficient adjustments. Positive moods have also been linked to reduced susceptibility, as they promote systematic information processing. In group settings, methods such as process accountability and motivation through competition rather than cooperation can help overcome group anchoring bias. However, even advanced business intelligence systems may fail to mitigate the effect of plausible anchors, highlighting the need for explicit forewarnings in technological interfaces.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/Anchoring_effect)

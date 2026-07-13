@@ -6,27 +6,53 @@ subcategory: "Heuristic"
 domain_tags: "psychology; social; belief"
 short_definition: "A generalized belief about a particular group or class of people."
 wiki_url: "https://en.wikipedia.org/wiki/Stereotype"
+source_url: "https://en.wikipedia.org/wiki/Stereotype"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-13T00:18:27.691035+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **Definition**
-A stereotype is a generalized belief about a particular group or class of people, an expectation held about every person within that group regarding their personality, preferences, appearance, or ability. Stereotypes can be positive, neutral, or negative and may be either conscious (explicit) or subconscious (implicit).
+## Definition
 
-**What it is**
-Stereotypes serve as shortcuts in processing information about individuals, allowing us to rely on previously stored knowledge instead of evaluating each person independently. They are often inaccurate and resistant to new information, resulting from associative networks in our semantic memory. Stereotypes can be divided into two categories: explicit, which we consciously use to judge others, and implicit, lying subconsciously within us. Explicit stereotypes can be mitigated with conscious control but often lead to biased judgments. Implicit stereotypes, however, are automatic and involuntary associations that may not align with our conscious beliefs (e.g., associating electricians more commonly with men or teachers more commonly with women).
+In social psychology, a stereotype is defined as a generalized belief about a particular category of people. It functions as an expectation that individuals hold regarding every member of a specific group. These expectations are not limited to a single attribute; they can encompass various dimensions, including personality traits, preferences, physical appearance, and abilities. While the concise definition describes stereotypes as generalized beliefs, it is important to note that these beliefs may or may not accurately reflect reality. Stereotypes are often resistant to new information and can be faulty, although research indicates that their accuracy varies by context. For instance, studies on national-origin and astrological-sign stereotypes have found them to be inaccurate, whereas gender stereotypes have been found to be more likely to reflect reality in certain contexts.
 
-**Why it happens**
-From an evolutionary perspective, stereotyping emerged as a survival mechanism to quickly categorize others based on their perceived characteristics, helping us predict their behavior and potential threats. Cognitively, stereotypes help simplify and systematize information, making it easier to identify, recall, predict, and react to. Socially, stereotypes allow groups to maintain their distinct identities by emphasizing differences between ingroups and outgroups.
+Stereotypes are generally categorized into two types based on consciousness: explicit and implicit. Explicit stereotypes are beliefs about a group that a person is consciously aware of and knowingly uses to judge others. In contrast, implicit stereotypes lie within an individual’s subconsciousness, operating without their control or awareness. These implicit associations are built upon associative networks in semantic memory and are activated automatically.
 
-**Examples**
-1. Business: In the tech industry, women are often underrepresented in leadership positions due to implicit stereotypes that men are more competent in STEM fields. This bias hinders opportunities for women and leads to a lack of diversity in ideas and perspectives.
-2. Daily Life: Implicit associations may cause people to perceive African Americans as more aggressive or dangerous than whites, resulting in disproportionate incarceration rates and biased policing practices.
-3. History: During World War II, the Japanese American internment was justified through stereotypes depicting Japanese immigrants as a threat to national security, despite their long history of peaceful coexistence in the United States.
+## How it works
 
-**How to avoid it**
-1. Education and Awareness: Increasing knowledge about stereotypes and their impact can help individuals recognize and challenge their own biases.
-2. Contact and Interaction: Frequent positive interactions with members of different groups helps break down stereotypes by providing counterexamples that contradict previously held beliefs.
-3. Policies and Training: Organizations can implement policies that promote diversity, equity, and inclusion, and provide training to employees on unconscious bias and its consequences.
-4. Media Representation: Encouraging diverse representation in media can help challenge stereotypes by presenting a more accurate portrayal of different groups.
+Stereotypes serve primarily as cognitive shortcuts that make information processing easier. By allowing perceivers to rely on previously stored knowledge rather than processing incoming information for each individual, stereotypes simplify and systematize data. This process helps people make sense of the world by categorizing objects or people. Within this framework, differences between groups are accentuated, while similarities within a group are emphasized. This categorization allows individuals to identify response patterns, recall information more easily, and predict behavior with less cognitive demand.
 
-**References**
-- [Wikipedia Entry](https://en.wikipedia.org/wiki/Stereotype)
+The activation of stereotypes is often automatic. According to the dual-process model, stereotype activation occurs automatically upon encountering a member of a stereotyped group, followed by a controlled processing stage where an individual may choose to disregard the activated information. Research indicates that this automatic activation happens regardless of an individual’s level of prejudice; even low-prejudice individuals exhibit automatic stereotype activation when exposed to relevant cues. However, subsequent research suggests that the nature of the cue matters: if only neutral category labels are presented, high- and low-prejudice individuals may respond differently than if stereotypic attributes are directly primed.
+
+Stereotypes also serve social functions beyond individual cognition. They help maintain group identity and consensus. Individuals use stereotypes to explain social events, justify the actions of their own group (ingroup) toward others (outgroup), and differentiate their ingroup in a positive light. For example, stereotypes may be employed to justify historical colonial activities or to preserve a positive self-image relative to other groups. Furthermore, stereotypes can reflect intergroup relations; they are often the consequence of motivated behavior aimed at emphasizing differences between groups rather than the cause of those behaviors.
+
+## Evidence and limitations
+
+The accuracy of stereotypes is a subject of mixed empirical results. While early theories, such as those by Gordon Allport and Katz and Braly, assumed that outgroup stereotypes reflected uniform antipathy or were uniformly negative, contemporary models suggest a more complex landscape. The Stereotype Content Model (SCM) proposes that stereotypes vary along two dimensions: warmth and competence. These dimensions are predicted by perceived status and competition. This model explains why some groups are admired but disliked, while others are liked but disrespected. A newer iteration, the Agency-Beliefs-Communion (ABC) model, suggests that stereotypes are spontaneously generated along three dimensions: agency, beliefs, and communion, with a curvilinear relationship between agency and communion influencing perceptions.
+
+Despite their cognitive utility, stereotypes have significant limitations. They are often resistant to change and can persist due to the cognitive effects of schematic processing, where confirming behaviors strengthen existing beliefs. Additionally, affective components of prejudice can render logical arguments against stereotypes ineffective. Correspondence bias, the tendency to attribute behavior to personality rather than situational factors, plays a crucial role in forming and maintaining stereotypes. For instance, individuals high in correspondence bias are more likely to stereotype low-status groups as incompetent.
+
+Illusory correlation also contributes to stereotype formation. When two statistically infrequent events co-occur, such as a minority group membership and undesirable behavior, observers tend to overestimate the frequency of this co-occurrence. This leads to the misattribution of rare traits to minority groups at higher rates than majority groups, even when proportions are equivalent.
+
+## Examples
+
+Stereotypes manifest in various domains, including gender, profession, and national origin. In the realm of implicit stereotypes, a person might consciously believe that men and women are equally capable electricians or teachers, yet automatically associate these professions more strongly with one gender due to subconscious associative networks.
+
+In professional contexts, studies have identified biases regarding sector affiliation. Employees in the public sector are often stereotyped as less professional compared to those in the private sector, a perception influenced by assumptions about bureaucracy and red tape. Similarly, correspondence bias leads individuals to stereotype the poor and women as incompetent while viewing the wealthy and men as competent, based on status cues rather than actual performance data.
+
+Artificial intelligence systems have also demonstrated stereotyping behaviors. Studies on AI text generators revealed that while models may respond positively to direct queries about African Americans, they can exhibit covert racist stereotyping based on dialect. In image generation, gender stereotypes are evident; women are frequently sexualized or placed in suggestive positions without prompting, whereas men are visualized as strong, assertive, and dominant unless otherwise specified.
+
+Historically, stereotypes have been used to justify social policies. For example, Europeans stereotyped African, Indian, and Chinese people as incapable of financial advancement without European help, a belief used to justify colonialism. Similarly, during World War II, Black American students held more negative stereotypes of countries that were U.S. enemies, illustrating how intergroup relations shape stereotype content.
+
+## How to reduce its influence
+
+Reducing the influence of stereotypes involves both cognitive training and awareness of automatic processes. Research indicates that people can be trained to activate counterstereotypic information. In studies where participants were taught to respond "No" to stereotypic traits and "Yes" to nonstereotypic traits upon seeing a category label, subjects showed reduced stereotype activation. This method relies on learning new associations rather than simply negating existing ones.
+
+For explicit stereotypes, conscious awareness can partially mitigate decision bias. However, attempts to offset this bias often fail to be truly impartial because individuals may underestimate or overestimate the influence of their own stereotypes. Therefore, relying solely on conscious control is insufficient.
+
+Addressing implicit stereotypes requires understanding that they are automatic and involuntary. Since they are built on associative networks in memory, changing them involves altering these associations through repeated exposure to counter-stereotypic examples. Furthermore, recognizing the role of illusory correlation and correspondence bias can help individuals critically evaluate their judgments, distinguishing between situational factors and dispositional attributions.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/Stereotype)

@@ -7,9 +7,14 @@ import wikipediaapi
 from bs4 import BeautifulSoup
 import re
 
+try:
+    from .content_utils import write_article
+except ImportError:  # Direct script execution: uv run scripts/process_failures.py
+    from content_utils import write_article
+
 # Configuration
-OLLAMA_API_URL = "http://localhost:11434/api/generate"
-DEFAULT_MODEL = "mistral"
+OLLAMA_API_URL = os.environ.get("OLLAMA_API_URL", "http://localhost:11434/api/generate")
+DEFAULT_MODEL = os.environ.get("OLLAMA_MODEL", "qwen3.6:35b-a3b")
 CONTENT_DIR = "content/biases"
 INPUT_FILE = "Master_Cognitive_Biases_Complete_Full.csv"
 FAILURES_FILE = "failures.txt"
@@ -214,22 +219,16 @@ def main():
             new_failures.append(name)
             continue
             
-        # 4. Save
-        frontmatter = f"""---
-title: "{name}"
-bias_id: "{bias_id}"
-category: "{row['category']}"
-subcategory: "{row['subcategory']}"
-domain_tags: "{row['domain_tags']}"
-short_definition: "{row['short_definition']}"
-wiki_url: "{url}"
----
+        # 4. Save with safely encoded frontmatter and provenance.
+        write_article(
+            output_path,
+            row,
+            summary,
+            url,
+            model=args.model,
+            source_name=source or "Unknown",
+        )
 
-"""
-        with open(output_path, 'w') as f:
-            f.write(frontmatter)
-            f.write(summary)
-            
         print(f"  - Saved to {output_path}")
         time.sleep(0.5)
 

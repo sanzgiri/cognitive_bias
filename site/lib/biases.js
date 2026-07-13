@@ -5,14 +5,19 @@ import { remark } from 'remark';
 import html from 'remark-html';
 
 const contentDirectory = path.join(process.cwd(), '../content/biases');
+let cachedBiasesData;
 
 export function getSortedBiasesData() {
+    if (cachedBiasesData) {
+        return cachedBiasesData;
+    }
+
     // Get file names under /content/biases
     if (!fs.existsSync(contentDirectory)) {
         return [];
     }
 
-    const fileNames = fs.readdirSync(contentDirectory);
+    const fileNames = fs.readdirSync(contentDirectory).filter((fileName) => fileName.endsWith('.md'));
     const allBiasesData = fileNames.map((fileName) => {
         // Remove ".md" from file name to get id
         const id = fileName.replace(/\.md$/, '');
@@ -31,21 +36,16 @@ export function getSortedBiasesData() {
         };
     });
 
-    // Sort biases by title
-    return allBiasesData.sort((a, b) => {
-        if (a.title < b.title) {
-            return -1;
-        } else {
-            return 1;
-        }
-    });
+    // Sort biases by title and cache the immutable build-time index.
+    cachedBiasesData = allBiasesData.sort((a, b) => a.title.localeCompare(b.title));
+    return cachedBiasesData;
 }
 
 export function getAllBiasIds() {
     if (!fs.existsSync(contentDirectory)) {
         return [];
     }
-    const fileNames = fs.readdirSync(contentDirectory);
+    const fileNames = fs.readdirSync(contentDirectory).filter((fileName) => fileName.endsWith('.md'));
     return fileNames.map((fileName) => {
         return {
             params: {
@@ -57,6 +57,11 @@ export function getAllBiasIds() {
 
 export async function getBiasData(id) {
     const fullPath = path.join(contentDirectory, `${id}.md`);
+
+    if (!fs.existsSync(fullPath)) {
+        return null;
+    }
+
     const fileContents = fs.readFileSync(fullPath, 'utf8');
 
     // Use gray-matter to parse the post metadata section

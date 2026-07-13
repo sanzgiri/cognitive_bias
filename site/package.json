@@ -2,22 +2,29 @@
   "name": "site",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate:content": "node scripts/validate-content.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:http": "node tests/http-check.mjs",
+    "check": "npm run lint && npm run validate:content && npm test && npm run build && npm run test:http"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
-    "next": "16.0.5",
+    "next": "^16.2.10",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "remark": "^15.0.1",
     "remark-html": "^16.0.1"
   },
   "devDependencies": {
+    "baseline-browser-mapping": "^2.10.43",
     "eslint": "^9",
-    "eslint-config-next": "16.0.5"
+    "eslint-config-next": "^16.2.10",
+    "postcss": "^8.5.10"
   }
 }

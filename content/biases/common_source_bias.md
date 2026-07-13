@@ -6,34 +6,51 @@ subcategory: "Recall"
 domain_tags: "psychology; probability; reasoning"
 short_definition: "The tendency to make false inferences when two events share a common source but are independent."
 wiki_url: "https://en.wikipedia.org/wiki/Common_source_bias"
+source_url: "https://en.wikipedia.org/wiki/Common_source_bias"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-13T01:41:50.570072+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **Common Source Bias: The Misleading Connection Between Two Independent Events**
+## Definition
 
-**Definition:**
-Common source bias is a type of sampling bias that arises when two seemingly unrelated events or variables share a common source, leading individuals to draw incorrect conclusions about their relationship. This bias can significantly impact the reliability and validity of research findings in various fields, particularly in surveys, experiments, and observational studies.
+Common source bias is a specific form of sampling bias that arises when both the independent and dependent variables in a study are collected from the same group of individuals or entities. This phenomenon occurs across various research methodologies, including surveys, experiments, and observational studies. The core issue lies not merely in the statistical correlation between variables, but in the artificial inflation of relationships due to the shared origin of the data.
 
-**What it is:**
-At its core, common source bias occurs when data collection methods or sources exert an undue influence on the results, skewing the interpretation of the relationship between variables. This bias can manifest in two main ways: common method bias (also known as common method variance) and common source bias. Common method bias arises when the same method or instrument is used to collect data from multiple sources, leading to an over-representation of certain factors. In contrast, common source bias occurs when the information or data collected is influenced by a single source such as an individual, group, or organization.
+While often discussed alongside common method bias, a distinction is drawn in scholarly literature: common method bias refers to the variance attributable to the measurement instrument or procedure itself, whereas common source bias specifically highlights the influence of the single source—such as an individual, group, or organization—from which the information is derived. This bias is particularly concerning because it can lead to unreliable results, potentially producing false positives where no genuine relationship exists between the variables being studied. Consequently, many scholars argue that controlling for this bias is a critical requirement for ensuring the validity of research findings.
 
-The psychology behind common source bias stems from the fact that humans tend to seek patterns and connections in seemingly unrelated events. When faced with data from a common source, people may unknowingly incorporate their own biases, beliefs, or perspectives into their interpretations, leading to incorrect conclusions about the relationship between variables.
+## How it works
 
-**Why it happens:**
-Common source bias can occur due to various evolutionary, cognitive, and social factors. From an evolutionary perspective, our ancestors relied on patterns and connections in their environment for survival. This propensity towards pattern recognition may still play a role in our current cognition, leading us to draw false conclusions about unrelated events when they share a common source.
+The mechanism behind common source bias is rooted in the influence of the data source on the collected information. When data is gathered from a single source, that source’s unique characteristics inevitably shape the responses. For instance, if a survey is administered and interpreted by a single individual, their own beliefs, biases, and perspectives may unconsciously influence the participants' answers. This creates a scenario where the data reflects the subjective attitudes, values, and behaviors of the specific context rather than an objective reality.
 
-Cognitively, common source bias can be explained by the confirmation bias, which is our tendency to seek out and remember information that supports our existing beliefs while disregarding contradictory evidence. In the case of common source bias, this bias can lead individuals to interpret data from a common source in a way that confirms their preconceived notions about the relationship between variables.
+A primary driver of this bias is the reliance on "self-reporting." Because self-reported data is inherently subjective, it is limited by the individual’s perception of their own attitudes and behaviors. When both the predictor and outcome variables are derived from these self-reports, any systematic error in the participant’s self-perception affects both variables simultaneously, creating a spurious correlation.
 
-Socially, common source bias may arise due to group dynamics or organizational culture. For example, employees within an organization may share similar beliefs and perspectives, leading to biased responses when participating in surveys or other data collection methods.
+Furthermore, participant selection plays a significant role in exacerbating this bias. If participants are selected based on their direct association with the source of interest, their responses may be biased toward that source’s perspective. Similarly, if selection is based solely on willingness to participate, the resulting sample may not be representative of the broader population. In such cases, the data collected is not a random sample of the phenomenon but a filtered reflection of the specific group or individual providing the information.
 
-**Examples:**
-1. In business settings, common source bias can lead managers to make faulty decisions based on employee performance evaluations. If these evaluations are conducted by a single manager or within a department, the results may be skewed due to shared biases and expectations.
-2. In daily life, common source bias can influence perceptions about the effectiveness of various health interventions. For example, if a group of individuals learn about a new diet from the same source (e.g., social media influencer), they may report similar improvements in their health despite experiencing no actual benefits from the intervention.
-3. In history, common source bias played a role in the Salem Witch Trials of 1692. The majority of accusations against alleged witches came from young girls who were subjected to the same examination procedures, leading to a chain of false accusations based on their shared experiences and beliefs.
+## Evidence and limitations
 
-**How to avoid it:**
-Avoiding common source bias requires careful planning and design in data collection methods. Researchers can minimize its impact by employing multiple sources for data collection, using a variety of methods to gather information, and ensuring that participants are selected randomly and not based on their association with the source. Additionally, researchers can seek to control for common method variance by using statistical techniques such as factor analysis or structural equation modeling.
+The prevalence of common source bias varies by field, with some scholars noting it is most prevalent in public administration research. In this domain, performance measures are often evaluated using explanatory and perceptual measures drawn from the same source. This can lead to false positives when organizational performance is assessed based on subjective perceptions rather than objective metrics.
 
-Another approach is to supplement survey data with administrative and/or archival data, although this method may not always reliably counter the issue due to a lack of comprehensive methodology for controlling method biases.
+However, there are significant limitations in how this bias is understood and addressed. While it is widely recognized as a threat to validity, there is currently no comprehensive methodology for controlling method biases effectively. Statistical remedies proposed in various studies have not been shown to reliably counter the issue. This lack of reliable statistical correction underscores the difficulty of isolating the bias once data collection has occurred.
 
-**References:**
-- [Wikipedia Entry](https://en.wikipedia.org/wiki/Common_source_bias)
+The evidence also suggests that the bias is not uniform. It depends heavily on whether the data is influenced by a single individual, a group, or an organization. The subjective nature of self-reporting means that the bias is limited to the attitudes and behaviors of the specific individuals involved, rather than reflecting universal truths. Therefore, while the concept is well-documented as a theoretical risk, practical evidence of its exact magnitude in different contexts remains difficult to quantify due to the lack of standardized control methods.
+
+## Examples
+
+A clear illustration of common source bias occurs in organizational performance evaluations. If a manager’s perception of their team’s productivity (independent variable) and their assessment of the team’s morale (dependent variable) are both collected via a single survey completed by that same manager, the results may show a strong correlation. However, this correlation might be an artifact of the manager’s general optimism or pessimism rather than a true link between productivity and morale.
+
+Another example involves participant selection bias. If a study on workplace satisfaction selects participants only from employees who have expressed a willingness to participate in research, the data may reflect the views of those who are more engaged or vocal, rather than the entire workforce. If both job satisfaction and turnover intent are measured from this non-representative group, the findings cannot be generalized to the broader population.
+
+In public administration, a common example is the evaluation of government programs where performance metrics are derived from the same administrative records that track program inputs. If the data source is biased toward reporting success due to institutional pressure, both the input and output measures will reflect this bias, leading to an overestimation of the program’s effectiveness.
+
+## How to reduce its influence
+
+Addressing common source bias requires proactive strategies, as post-hoc statistical corrections are largely ineffective. One proposed *ex ante* remedy is the supplementation of survey data with administrative or archival data. By using objective records alongside subjective surveys, researchers can mitigate the reliance on a single source of information. However, it is important to note that this approach is not yet universally adopted, and many studies still rely solely on self-reported data.
+
+Given that statistical remedies do not reliably counter the issue, the most effective reduction strategy lies in study design. Researchers should aim to separate the sources of independent and dependent variables. For example, collecting performance data from official records while collecting perceptual data from surveys can help break the link between the two measures. Additionally, ensuring that participant selection is random and representative, rather than based on association with the source or willingness to participate, can reduce the skewing of results.
+
+Despite these recommendations, the field currently lacks a comprehensive methodology for controlling method biases. Therefore, researchers must remain cautious in interpreting results where both variables originate from the same source, acknowledging that observed correlations may be inflated by the shared origin of the data rather than reflecting true causal relationships.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/Common_source_bias)

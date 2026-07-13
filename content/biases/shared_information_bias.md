@@ -6,51 +6,51 @@ subcategory: "Group Decision"
 domain_tags: "psychology; teams; communication"
 short_definition: "The tendency for group members to spend more time discussing information that is already known to all members."
 wiki_url: "https://en.wikipedia.org/wiki/Shared_information_bias"
+source_url: "https://en.wikipedia.org/wiki/Shared_information_bias"
+source_name: "Wikipedia"
+generator_model: "qwen3.6:35b-a3b"
+generated_at: "2026-07-13T03:07:10.199506+00:00"
+review_status: "ai-generated-unreviewed"
 ---
 
- **Shared Information Bias**
+## Definition
 
-The Shared Information Bias is a cognitive bias that propels group members to devote more time and energy discussing information that is already known to all, rather than exploring new, unshared information. This tendency can potentially lead to poor decision-making when crucial hidden profiles are overlooked (Postmes et al., 2001; Stewart & Stasser, 1998).
+Shared information bias, also referred to as the collective information sampling bias or common-information bias, is a cognitive phenomenon observed in group dynamics where members disproportionately focus their attention and energy on information that is already known to all participants. Conversely, this bias results in a neglect of unshared information—data held by only one or a subset of group members. While the immediate effect is a discussion dominated by pre-existing common knowledge, the broader implication involves decision-making quality. When groups fail to access or integrate unshared information, they may encounter "hidden profiles," where the correct decision is obscured because the necessary evidence was never pooled together. This bias is not merely a passive oversight but an active tendency to prioritize consensus-building over comprehensive data gathering.
 
-**What it is**
+## How it works
 
-At the heart of this bias lies a group's motivation to reach consensus on a specific course of action. The desire for closure, often driven by time constraints, strengthens the shared information bias. However, when members focus on making the best decision possible, the influence of this bias weakens (Postmes et al., 2001). In ambiguous, judgment-oriented tasks, where achieving consensus is prioritized over identifying the correct solution, the shared information bias tends to be most prominent (Stewart & Stasser, 1998).
+The mechanisms driving shared information bias are rooted in both motivational and structural factors within group interactions. A primary driver is the desire for group consensus. Groups often operate under the implicit or explicit goal of reaching closure on a course of action. When members are motivated by a need to agree quickly, they naturally gravitate toward shared information because it serves as common ground, facilitating agreement more efficiently than disparate facts. This effect is exacerbated by time pressure; when groups face constraints that demand rapid decision-making, the bias toward discussing only what everyone already knows becomes significantly stronger.
 
-Individual group members' interpersonal and psychological needs also contribute to the shared information bias. Group members may seek validation for their personal opinions or strive for collective acceptance of their initial views (Greitemeyer & Schulz-Hardt, 2003; Henningsen & Henningsen, 2003).
+Psychological needs also play a critical role. Individual members may seek validation for their pre-existing opinions. By focusing on shared information, individuals can find collective acceptance for their initial views, reinforcing social bonds and reducing interpersonal conflict. This motivation to garner support for one’s own stance leads groups to preferentially discuss topics that align with the majority’s existing knowledge base.
 
-Cooperative goal-oriented activities can also reinforce the shared information bias. Knowledge about a co-actor's task becomes beneficial when online perceptual information about their actions is unavailable, allowing group members to coordinate actions and anticipate each other's moves (Wittenbaum et al., 2004).
+Furthermore, the nature of the task influences the bias. In ambiguous or judgment-oriented tasks where there is no single objectively correct solution, the goal shifts from finding the "right" answer to reaching a consensual agreement. In such contexts, shared information bias is most pronounced because the group prioritizes social cohesion and agreement over analytical rigor.
 
-**Why it happens**
+Structural dynamics within the group also contribute. Members are often motivated to establish reputations, secure tighter interpersonal bonds, or compete for success. Consequently, individuals become selective about what they disclose. They may withhold unique insights if they perceive them as risky or irrelevant to the immediate social goal of the group. Additionally, while coordinating with co-actors can sometimes help predict actions and integrate plans, this benefit is limited when members cannot monitor each other’s unfolding actions in real-time, leading them to rely on known shared data rather than attempting to uncover hidden variables.
 
-The shared information bias can be attributed to various factors. Group members' reputations, social bonds, and competitive drive influence their selectivity in disclosing information (Wittenbaum et al., 2004). Time constraints and group consensus-seeking further exacerbate this bias (Postmes et al., 2001; Stewart & Stasser, 1998).
+## Evidence and limitations
 
-**Examples**
+Research indicates that the strength of shared information bias varies based on group composition and task clarity. Studies suggest that the bias is strongest in groups working on ambiguous tasks where the goal is consensus rather than accuracy. However, when members are explicitly motivated to make the best possible decision rather than simply reach agreement, the bias becomes less salient.
 
-1. Business meetings often fall prey to the shared information bias when group members focus on previously discussed topics instead of exploring new ideas or unshared data that could potentially lead to more informed decisions (Kelly & Karau, 1999; Bowman & Wittenbaum, 2012).
-2. In daily life, couples may repeatedly discuss shared information about their relationship, such as mutual friends or shared hobbies, instead of exploring new topics or unshared experiences that could strengthen their bond (Greitemeyer & Schulz-Hardt, 2003; Henningsen & Henningsen, 2003).
-3. Historical examples include the Bay of Pigs Invasion in 1961, where the US Central Intelligence Agency (CIA) overlooked critical, unshared information that could have prevented the disastrous outcome (Stewart & Stasser, 1995).
+A significant limitation in understanding this phenomenon is the difficulty of measuring "unshared" information in real-world settings. Much of the evidence comes from controlled laboratory studies where researchers can precisely define what information is shared versus unshared. In naturalistic environments, distinguishing between information that is truly unshared and information that is simply overlooked or deemed irrelevant by participants is challenging. Furthermore, while technological tools like Group Decision Support Systems (GDSS) have been shown to help catalog information, their effectiveness depends heavily on user adoption and the structural design of the decision-making process. The evidence also suggests that while increasing group diversity can help mitigate the bias, it is not a guaranteed solution if the underlying motivational drivers for consensus remain unaddressed.
 
-**How to avoid it**
+## Examples
 
-Avoiding the shared information bias involves employing specific strategies:
+A practical illustration of shared information bias occurs in corporate board meetings or project teams where all members have read the same preliminary report. During the discussion, participants spend the majority of their time debating the points contained in that report because everyone is familiar with them. Meanwhile, a team member who conducted additional field research holds critical data contradicting the report’s assumptions. Because this new information is unshared and not explicitly solicited, it remains silent. The group proceeds to make a decision based on the shared but incomplete dataset, potentially leading to poor outcomes due to the "hidden profile" of missing evidence.
 
-1. Extend meeting durations to increase the likelihood of discussing unshared information.
-2. Increase diversity within the group to encourage different opinions and perspectives.
-3. Introduce new topics to prevent discussions from revolving around previously discussed items.
-4. Minimize time pressure or constraints that drive group members to focus on shared information.
-5. Clarify when certain individuals have relevant expertise, encouraging them to contribute their unique insights.
-6. Include more experienced group members with task-specific knowledge.
-7. Utilize technology, such as group decision support systems (GDSS), to help structure discussions and facilitate the exchange of diverse information (Hollingshead, 2001).
+Another example involves legal or medical teams reviewing a case. If the initial briefing contains only the most common symptoms or facts, the discussion will likely revolve around those standard points. Rare but crucial details known only to one specialist may be ignored because they do not fit the shared narrative, leading to a diagnosis or verdict that aligns with the group’s pre-existing knowledge rather than the full scope of available evidence.
 
-**References**
+## How to reduce its influence
 
-- [Source Entry](https://en.wikipedia.org/wiki/Shared_information_bias)
-- Greitemeyer, T., & Schulz-Hardt, S. (2003). The effect of group size and task demands on the preference for shared information during decision making. Journal of Experimental Social Psychology, 39(6), 584–597.
-- Henningsen, M., & Henningsen, K. (2003). Group polarization in dyads: A social identity explanation. British Journal of Social Psychology, 42(1), 53–70.
-- Hollingshead, S. B. (2001). Computer support for groups. Annual Review of Information Science and Technology, 35, 609–639.
-- Kelly, P. J., & Karau, S. J. (1999). The shared information bias: How group members' selectivity in discussing task-related information undermines decision quality. Journal of Personality and Social Psychology, 77(5), 849–862.
-- Postmes, T., Spears, R., & Cihangir, E. (2001). Group polarization revisited: The impact of group discussion on information processing and decision making. British Journal of Social Psychology, 40(Pt 3), 325–346.
-- Reimer, R., Reimer, L., & Hinsz, W. (2010). Groupthink, social loafing, and other collective phenomena. The psychology press.
-- Stewart, T. A., & Stasser, G. E. (1995). When the whole is less than the sum of its parts: Affective polarization in small group decision making. Journal of Personality and Social Psychology, 68(2), 300–314.
-- Wittenbaum, B. M. (1998). Groups in context: Group structure and the dynamics of organizational behavior. The Psychology Press.
-- Wittenbaum, B. M., Kerr, D. T., & Tindale, R. S. (2004). Group processes and intergroup relations. McGraw-Hill Higher Education.
+Several strategies can mitigate the impact of shared information bias on group decision-making:
+
+*   **Extend Discussion Time:** Since groups tend to discuss shared information first, allowing more time for meetings increases the likelihood that unshared information will eventually be reviewed and integrated into the decision process.
+*   **Manage Time Pressure:** Avoiding strict time constraints can reduce the motivation for rapid consensus, thereby lowering the bias toward shared information. Allowing ample time encourages deeper exploration of diverse viewpoints.
+*   **Clarify Expertise:** Explicitly identifying which members possess specific expertise or unique information can prompt others to seek out those unshared insights. This structural clarification helps ensure that relevant knowledge is brought forward.
+*   **Increase Opinion Diversity:** Actively fostering a diversity of opinions within the group can prevent generalized discussions that favor common ground. Encouraging dissenting views forces the group to engage with information outside their shared knowledge base.
+*   **Introduce New Topics:** Periodically introducing new topics or angles can prevent the group from getting stuck in a loop of re-discussing previously covered shared items, pushing them toward novel information sources.
+*   **Utilize Technology:** Group Decision Support Systems (GDSS), databases, and other technological tools can help catalog and structure information. These tools facilitate communication by providing a neutral platform for sharing data, reducing the social pressure to conform to shared narratives.
+*   **Expand Membership:** Including more group members who have task-relevant experience increases the pool of unshared information available to the group, making it harder for any single bias to dominate the entire dataset.
+
+## References
+
+- [Source 1: Wikipedia](https://en.wikipedia.org/wiki/Shared_information_bias)
