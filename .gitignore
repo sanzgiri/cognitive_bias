@@ -21,3 +21,6 @@ reports/
 # Local agent state
 .knowledge/
 .taskboard.json
+
+# Local Netlify folder
+.netlify
